@@ -1,0 +1,3700 @@
+{
+ "ids": {
+  "userId": "6b0ee051932af4c612e197b0",
+  "txId": "6b0ee051932af4c612e197ea",
+  "reportId": "6b0ee07644a867474237a00a",
+  "user": {
+   "id": "6b0ee051932af4c612e197b0",
+   "fullName": "Aarav Sharma",
+   "email": "aarav@finflow.local",
+   "role": "USER",
+   "status": "ACTIVE",
+   "createdAt": "2026-12-01T14:57:21.533Z",
+   "lastLoginAt": null,
+   "passwordChangedAt": null
+  },
+  "admin": {
+   "id": "6b0ee051932af4c612e197a9",
+   "fullName": "FinFlow Administrator",
+   "email": "admin@finflow.local",
+   "role": "ADMIN",
+   "status": "ACTIVE",
+   "createdAt": "2026-12-01T14:57:21.308Z",
+   "lastLoginAt": "2026-12-01T14:57:58.431Z",
+   "passwordChangedAt": null
+  }
+ },
+ "fixtures": {
+  "/analytics/dashboard": {
+   "wallet": {
+    "id": "6b0ee051932af4c612e197b1",
+    "userId": "6b0ee051932af4c612e197b0",
+    "type": "USER",
+    "currency": "INR",
+    "balance": 2385100,
+    "balanceFormatted": "₹23,851.00",
+    "status": "ACTIVE",
+    "version": 4,
+    "frozenReason": null,
+    "frozenAt": null,
+    "createdAt": "2026-12-01T14:57:21.534Z",
+    "updatedAt": "2026-12-01T14:57:21.982Z"
+   },
+   "stats": {
+    "currency": "INR",
+    "totals": {
+     "incoming": 2530000,
+     "outgoing": 144900,
+     "incomingCount": 2,
+     "outgoingCount": 2
+    },
+    "last30Days": {
+     "incoming": 2530000,
+     "outgoing": 144900
+    },
+    "daily": [
+     {
+      "date": "2026-11-02",
+      "incoming": 0,
+      "outgoing": 0
+     },
+     {
+      "date": "2026-11-03",
+      "incoming": 0,
+      "outgoing": 0
+     },
+     {
+      "date": "2026-11-04",
+      "incoming": 0,
+      "outgoing": 0
+     },
+     {
+      "date": "2026-11-05",
+      "incoming": 0,
+      "outgoing": 0
+     },
+     {
+      "date": "2026-11-06",
+      "incoming": 0,
+      "outgoing": 0
+     },
+     {
+      "date": "2026-11-07",
+      "incoming": 0,
+      "outgoing": 0
+     },
+     {
+      "date": "2026-11-08",
+      "incoming": 0,
+      "outgoing": 0
+     },
+     {
+      "date": "2026-11-09",
+      "incoming": 0,
+      "outgoing": 0
+     },
+     {
+      "date": "2026-11-10",
+      "incoming": 0,
+      "outgoing": 0
+     },
+     {
+      "date": "2026-11-11",
+      "incoming": 0,
+      "outgoing": 0
+     },
+     {
+      "date": "2026-11-12",
+      "incoming": 0,
+      "outgoing": 0
+     },
+     {
+      "date": "2026-11-13",
+      "incoming": 0,
+      "outgoing": 0
+     },
+     {
+      "date": "2026-11-14",
+      "incoming": 0,
+      "outgoing": 0
+     },
+     {
+      "date": "2026-11-15",
+      "incoming": 0,
+      "outgoing": 0
+     },
+     {
+      "date": "2026-11-16",
+      "incoming": 0,
+      "outgoing": 0
+     },
+     {
+      "date": "2026-11-17",
+      "incoming": 0,
+      "outgoing": 0
+     },
+     {
+      "date": "2026-11-18",
+      "incoming": 0,
+      "outgoing": 0
+     },
+     {
+      "date": "2026-11-19",
+      "incoming": 0,
+      "outgoing": 0
+     },
+     {
+      "date": "2026-11-20",
+      "incoming": 0,
+      "outgoing": 0
+     },
+     {
+      "date": "2026-11-21",
+      "incoming": 0,
+      "outgoing": 0
+     },
+     {
+      "date": "2026-11-22",
+      "incoming": 0,
+      "outgoing": 0
+     },
+     {
+      "date": "2026-11-23",
+      "incoming": 0,
+      "outgoing": 0
+     },
+     {
+      "date": "2026-11-24",
+      "incoming": 0,
+      "outgoing": 0
+     },
+     {
+      "date": "2026-11-25",
+      "incoming": 0,
+      "outgoing": 0
+     },
+     {
+      "date": "2026-11-26",
+      "incoming": 0,
+      "outgoing": 0
+     },
+     {
+      "date": "2026-11-27",
+      "incoming": 0,
+      "outgoing": 0
+     },
+     {
+      "date": "2026-11-28",
+      "incoming": 0,
+      "outgoing": 0
+     },
+     {
+      "date": "2026-11-29",
+      "incoming": 0,
+      "outgoing": 0
+     },
+     {
+      "date": "2026-11-30",
+      "incoming": 0,
+      "outgoing": 0
+     },
+     {
+      "date": "2026-12-01",
+      "incoming": 2530000,
+      "outgoing": 144900
+     }
+    ],
+    "recentTransactions": [
+     {
+      "id": "6b0ee051932af4c612e197ea",
+      "reference": "FF-20261201-HSSETYPK",
+      "type": "TRANSFER",
+      "status": "COMPLETED",
+      "simulated": false,
+      "amount": 99900,
+      "amountFormatted": "₹999.00",
+      "currency": "INR",
+      "direction": "DEBIT",
+      "counterparty": {
+       "walletId": "6b0ee051932af4c612e197cb",
+       "name": "Kabir Singh"
+      },
+      "from": {
+       "walletId": "6b0ee051932af4c612e197b1",
+       "name": "Aarav Sharma"
+      },
+      "to": {
+       "walletId": "6b0ee051932af4c612e197cb",
+       "name": "Kabir Singh"
+      },
+      "description": "Concert",
+      "failureCode": null,
+      "failureReason": null,
+      "relatedTransactionId": null,
+      "refundTransactionId": null,
+      "refundedAt": null,
+      "createdAt": "2026-12-01T14:57:21.980Z",
+      "completedAt": "2026-12-01T14:57:21.983Z",
+      "failedAt": null
+     },
+     {
+      "id": "6b0ee051932af4c612e197e4",
+      "reference": "FF-20261201-2G5K2RM4",
+      "type": "TRANSFER",
+      "status": "COMPLETED",
+      "simulated": false,
+      "amount": 30000,
+      "amountFormatted": "₹300.00",
+      "currency": "INR",
+      "direction": "CREDIT",
+      "counterparty": {
+       "walletId": "6b0ee051932af4c612e197cb",
+       "name": "Kabir Singh"
+      },
+      "from": {
+       "walletId": "6b0ee051932af4c612e197cb",
+       "name": "Kabir Singh"
+      },
+      "to": {
+       "walletId": "6b0ee051932af4c612e197b1",
+       "name": "Aarav Sharma"
+      },
+      "description": "Rent share",
+      "failureCode": null,
+      "failureReason": null,
+      "relatedTransactionId": null,
+      "refundTransactionId": null,
+      "refundedAt": null,
+      "createdAt": "2026-12-01T14:57:21.970Z",
+      "completedAt": "2026-12-01T14:57:21.973Z",
+      "failedAt": null
+     },
+     {
+      "id": "6b0ee051932af4c612e197d8",
+      "reference": "FF-20261201-26PJBA5F",
+      "type": "TRANSFER",
+      "status": "COMPLETED",
+      "simulated": false,
+      "amount": 45000,
+      "amountFormatted": "₹450.00",
+      "currency": "INR",
+      "direction": "DEBIT",
+      "counterparty": {
+       "walletId": "6b0ee051932af4c612e197be",
+       "name": "Diya Patel"
+      },
+      "from": {
+       "walletId": "6b0ee051932af4c612e197b1",
+       "name": "Aarav Sharma"
+      },
+      "to": {
+       "walletId": "6b0ee051932af4c612e197be",
+       "name": "Diya Patel"
+      },
+      "description": "Dinner split",
+      "failureCode": null,
+      "failureReason": null,
+      "relatedTransactionId": null,
+      "refundTransactionId": null,
+      "refundedAt": null,
+      "createdAt": "2026-12-01T14:57:21.952Z",
+      "completedAt": "2026-12-01T14:57:21.956Z",
+      "failedAt": null
+     },
+     {
+      "id": "6b0ee051932af4c612e197b8",
+      "reference": "FF-20261201-GHQ8Z2NK",
+      "type": "DEPOSIT_SIMULATION",
+      "status": "COMPLETED",
+      "simulated": true,
+      "amount": 2500000,
+      "amountFormatted": "₹25,000.00",
+      "currency": "INR",
+      "direction": "CREDIT",
+      "counterparty": {
+       "walletId": "6b0ee0511097368f80cc1791",
+       "name": "FinFlow Simulated Bank"
+      },
+      "from": {
+       "walletId": "6b0ee0511097368f80cc1791",
+       "name": "FinFlow Simulated Bank"
+      },
+      "to": {
+       "walletId": "6b0ee051932af4c612e197b1",
+       "name": "Aarav Sharma"
+      },
+      "description": "Opening balance (simulated)",
+      "failureCode": null,
+      "failureReason": null,
+      "relatedTransactionId": null,
+      "refundTransactionId": null,
+      "refundedAt": null,
+      "createdAt": "2026-12-01T14:57:21.545Z",
+      "completedAt": "2026-12-01T14:57:21.551Z",
+      "failedAt": null
+     }
+    ],
+    "generatedAt": "2026-12-01T15:05:51.234Z"
+   },
+   "formatted": {
+    "incoming": "₹25,300.00",
+    "outgoing": "₹1,449.00"
+   },
+   "unreadNotifications": 5
+  },
+  "/transfers/recipients/recent": [
+   {
+    "walletId": "6b0ee051932af4c612e197cb",
+    "name": "Kabir Singh",
+    "lastTransferAt": "2026-12-01T14:57:21.980Z",
+    "transfers": 1
+   },
+   {
+    "walletId": "6b0ee051932af4c612e197be",
+    "name": "Diya Patel",
+    "lastTransferAt": "2026-12-01T14:57:21.952Z",
+    "transfers": 1
+   }
+  ],
+  "/wallet/summary": {
+   "wallet": {
+    "id": "6b0ee051932af4c612e197b1",
+    "userId": "6b0ee051932af4c612e197b0",
+    "type": "USER",
+    "currency": "INR",
+    "balance": 2385100,
+    "balanceFormatted": "₹23,851.00",
+    "status": "ACTIVE",
+    "version": 4,
+    "frozenReason": null,
+    "frozenAt": null,
+    "createdAt": "2026-12-01T14:57:21.534Z",
+    "updatedAt": "2026-12-01T14:57:21.982Z"
+   },
+   "ledger": {
+    "totalCredits": 2530000,
+    "totalDebits": 144900,
+    "ledgerBalance": 2385100,
+    "entries": 4,
+    "snapshotMatchesLedger": true
+   },
+   "usageToday": {
+    "day": "2026-12-01",
+    "outgoingAmount": 144900,
+    "outgoingCount": 2,
+    "remainingAmount": 4855100,
+    "remainingCount": 48
+   },
+   "limits": {
+    "minAmount": 100,
+    "maxAmount": 2500000,
+    "dailyAmountLimit": 5000000,
+    "dailyCountLimit": 50,
+    "newAccount": true
+   }
+  },
+  "/wallet/balance": {
+   "walletId": "6b0ee051932af4c612e197b1",
+   "currency": "INR",
+   "balance": 2385100,
+   "balanceFormatted": "₹23,851.00",
+   "status": "ACTIVE",
+   "asOf": "2026-12-01T15:05:51.250Z"
+  },
+  "/notifications/unread-count": {
+   "unread": 5
+  },
+  "/users/profile": {
+   "id": "6b0ee051932af4c612e197b0",
+   "fullName": "Aarav Sharma",
+   "email": "aarav@finflow.local",
+   "role": "USER",
+   "status": "ACTIVE",
+   "createdAt": "2026-12-01T14:57:21.533Z",
+   "lastLoginAt": "2026-12-01T15:05:50.959Z",
+   "passwordChangedAt": null
+  },
+  "/auth/me": {
+   "user": {
+    "id": "6b0ee051932af4c612e197b0",
+    "fullName": "Aarav Sharma",
+    "email": "aarav@finflow.local",
+    "role": "USER",
+    "status": "ACTIVE",
+    "createdAt": "2026-12-01T14:57:21.533Z",
+    "lastLoginAt": "2026-12-01T15:05:50.959Z",
+    "passwordChangedAt": null
+   },
+   "wallet": {
+    "id": "6b0ee051932af4c612e197b1",
+    "userId": "6b0ee051932af4c612e197b0",
+    "type": "USER",
+    "currency": "INR",
+    "balance": 2385100,
+    "balanceFormatted": "₹23,851.00",
+    "status": "ACTIVE",
+    "version": 4,
+    "frozenReason": null,
+    "frozenAt": null,
+    "createdAt": "2026-12-01T14:57:21.534Z",
+    "updatedAt": "2026-12-01T14:57:21.982Z"
+   }
+  },
+  "/auth/sessions": [
+   {
+    "id": "6b0ee24e807ad7354f85bb62",
+    "current": true,
+    "ip": "10.0.0.1",
+    "userAgent": "Mozilla/5.0 (fixture)",
+    "createdAt": "2026-12-01T15:05:50.971Z",
+    "lastUsedAt": "2026-12-01T15:05:50.966Z",
+    "expiresAt": "2026-12-08T15:05:50.966Z"
+   },
+   {
+    "id": "6b0ee051932af4c612e197b5",
+    "current": false,
+    "ip": "10.0.0.1",
+    "userAgent": "Mozilla/5.0 (fixture)",
+    "createdAt": "2026-12-01T14:57:21.537Z",
+    "lastUsedAt": "2026-12-01T14:57:21.537Z",
+    "expiresAt": "2026-12-08T14:57:21.537Z"
+   }
+  ],
+  "/wallet/transactions": {
+   "items": [
+    {
+     "id": "6b0ee051932af4c612e197ea",
+     "reference": "FF-20261201-HSSETYPK",
+     "type": "TRANSFER",
+     "status": "COMPLETED",
+     "simulated": false,
+     "amount": 99900,
+     "amountFormatted": "₹999.00",
+     "currency": "INR",
+     "direction": "DEBIT",
+     "counterparty": {
+      "walletId": "6b0ee051932af4c612e197cb",
+      "name": "Kabir Singh"
+     },
+     "from": {
+      "walletId": "6b0ee051932af4c612e197b1",
+      "name": "Aarav Sharma"
+     },
+     "to": {
+      "walletId": "6b0ee051932af4c612e197cb",
+      "name": "Kabir Singh"
+     },
+     "description": "Concert",
+     "failureCode": null,
+     "failureReason": null,
+     "relatedTransactionId": null,
+     "refundTransactionId": null,
+     "refundedAt": null,
+     "createdAt": "2026-12-01T14:57:21.980Z",
+     "completedAt": "2026-12-01T14:57:21.983Z",
+     "failedAt": null
+    },
+    {
+     "id": "6b0ee051932af4c612e197e4",
+     "reference": "FF-20261201-2G5K2RM4",
+     "type": "TRANSFER",
+     "status": "COMPLETED",
+     "simulated": false,
+     "amount": 30000,
+     "amountFormatted": "₹300.00",
+     "currency": "INR",
+     "direction": "CREDIT",
+     "counterparty": {
+      "walletId": "6b0ee051932af4c612e197cb",
+      "name": "Kabir Singh"
+     },
+     "from": {
+      "walletId": "6b0ee051932af4c612e197cb",
+      "name": "Kabir Singh"
+     },
+     "to": {
+      "walletId": "6b0ee051932af4c612e197b1",
+      "name": "Aarav Sharma"
+     },
+     "description": "Rent share",
+     "failureCode": null,
+     "failureReason": null,
+     "relatedTransactionId": null,
+     "refundTransactionId": null,
+     "refundedAt": null,
+     "createdAt": "2026-12-01T14:57:21.970Z",
+     "completedAt": "2026-12-01T14:57:21.973Z",
+     "failedAt": null
+    },
+    {
+     "id": "6b0ee051932af4c612e197d8",
+     "reference": "FF-20261201-26PJBA5F",
+     "type": "TRANSFER",
+     "status": "COMPLETED",
+     "simulated": false,
+     "amount": 45000,
+     "amountFormatted": "₹450.00",
+     "currency": "INR",
+     "direction": "DEBIT",
+     "counterparty": {
+      "walletId": "6b0ee051932af4c612e197be",
+      "name": "Diya Patel"
+     },
+     "from": {
+      "walletId": "6b0ee051932af4c612e197b1",
+      "name": "Aarav Sharma"
+     },
+     "to": {
+      "walletId": "6b0ee051932af4c612e197be",
+      "name": "Diya Patel"
+     },
+     "description": "Dinner split",
+     "failureCode": null,
+     "failureReason": null,
+     "relatedTransactionId": null,
+     "refundTransactionId": null,
+     "refundedAt": null,
+     "createdAt": "2026-12-01T14:57:21.952Z",
+     "completedAt": "2026-12-01T14:57:21.956Z",
+     "failedAt": null
+    },
+    {
+     "id": "6b0ee051932af4c612e197b8",
+     "reference": "FF-20261201-GHQ8Z2NK",
+     "type": "DEPOSIT_SIMULATION",
+     "status": "COMPLETED",
+     "simulated": true,
+     "amount": 2500000,
+     "amountFormatted": "₹25,000.00",
+     "currency": "INR",
+     "direction": "CREDIT",
+     "counterparty": {
+      "walletId": "6b0ee0511097368f80cc1791",
+      "name": "FinFlow Simulated Bank"
+     },
+     "from": {
+      "walletId": "6b0ee0511097368f80cc1791",
+      "name": "FinFlow Simulated Bank"
+     },
+     "to": {
+      "walletId": "6b0ee051932af4c612e197b1",
+      "name": "Aarav Sharma"
+     },
+     "description": "Opening balance (simulated)",
+     "failureCode": null,
+     "failureReason": null,
+     "relatedTransactionId": null,
+     "refundTransactionId": null,
+     "refundedAt": null,
+     "createdAt": "2026-12-01T14:57:21.545Z",
+     "completedAt": "2026-12-01T14:57:21.551Z",
+     "failedAt": null
+    }
+   ],
+   "pagination": {
+    "page": 1,
+    "limit": 20,
+    "total": 4,
+    "totalPages": 1
+   }
+  },
+  "/wallet/ledger": {
+   "items": [
+    {
+     "id": "6b0ee051932af4c612e197eb",
+     "transactionId": "6b0ee051932af4c612e197ea",
+     "transactionReference": "FF-20261201-HSSETYPK",
+     "transactionType": "TRANSFER",
+     "walletId": "6b0ee051932af4c612e197b1",
+     "direction": "DEBIT",
+     "amount": 99900,
+     "amountFormatted": "₹999.00",
+     "currency": "INR",
+     "balanceAfter": 2385100,
+     "balanceAfterFormatted": "₹23,851.00",
+     "sequence": 4,
+     "description": "Concert",
+     "createdAt": "2026-12-01T14:57:21.984Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197e6",
+     "transactionId": "6b0ee051932af4c612e197e4",
+     "transactionReference": "FF-20261201-2G5K2RM4",
+     "transactionType": "TRANSFER",
+     "walletId": "6b0ee051932af4c612e197b1",
+     "direction": "CREDIT",
+     "amount": 30000,
+     "amountFormatted": "₹300.00",
+     "currency": "INR",
+     "balanceAfter": 2485000,
+     "balanceAfterFormatted": "₹24,850.00",
+     "sequence": 3,
+     "description": "Rent share",
+     "createdAt": "2026-12-01T14:57:21.974Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197d9",
+     "transactionId": "6b0ee051932af4c612e197d8",
+     "transactionReference": "FF-20261201-26PJBA5F",
+     "transactionType": "TRANSFER",
+     "walletId": "6b0ee051932af4c612e197b1",
+     "direction": "DEBIT",
+     "amount": 45000,
+     "amountFormatted": "₹450.00",
+     "currency": "INR",
+     "balanceAfter": 2455000,
+     "balanceAfterFormatted": "₹24,550.00",
+     "sequence": 2,
+     "description": "Dinner split",
+     "createdAt": "2026-12-01T14:57:21.957Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197ba",
+     "transactionId": "6b0ee051932af4c612e197b8",
+     "transactionReference": "FF-20261201-GHQ8Z2NK",
+     "transactionType": "DEPOSIT_SIMULATION",
+     "walletId": "6b0ee051932af4c612e197b1",
+     "direction": "CREDIT",
+     "amount": 2500000,
+     "amountFormatted": "₹25,000.00",
+     "currency": "INR",
+     "balanceAfter": 2500000,
+     "balanceAfterFormatted": "₹25,000.00",
+     "sequence": 1,
+     "description": "Opening balance (simulated)",
+     "createdAt": "2026-12-01T14:57:21.552Z"
+    }
+   ],
+   "pagination": {
+    "page": 1,
+    "limit": 20,
+    "total": 4,
+    "totalPages": 1
+   }
+  },
+  "/notifications": {
+   "items": [
+    {
+     "id": "6b0ee05344a8674742379fd6",
+     "type": "MONEY_SENT",
+     "title": "Money sent",
+     "message": "You sent ₹999.00 to Kabir Singh.",
+     "data": {
+      "transactionId": "6b0ee051932af4c612e197ea",
+      "reference": "FF-20261201-HSSETYPK",
+      "amount": 99900,
+      "currency": "INR"
+     },
+     "isRead": false,
+     "readAt": null,
+     "createdAt": "2026-12-01T14:57:23.477Z"
+    },
+    {
+     "id": "6b0ee05344a8674742379fd3",
+     "type": "ACCOUNT_ALERT",
+     "title": "Welcome to FinFlow",
+     "message": "Your wallet is ready. Remember: all money in FinFlow is simulated.",
+     "data": {},
+     "isRead": false,
+     "readAt": null,
+     "createdAt": "2026-12-01T14:57:23.475Z"
+    },
+    {
+     "id": "6b0ee05344a8674742379fcb",
+     "type": "MONEY_RECEIVED",
+     "title": "Money received",
+     "message": "You received ₹300.00 from Kabir Singh.",
+     "data": {
+      "transactionId": "6b0ee051932af4c612e197e4",
+      "reference": "FF-20261201-2G5K2RM4",
+      "amount": 30000,
+      "currency": "INR"
+     },
+     "isRead": false,
+     "readAt": null,
+     "createdAt": "2026-12-01T14:57:23.469Z"
+    },
+    {
+     "id": "6b0ee05344a8674742379fb9",
+     "type": "DEPOSIT_RECEIVED",
+     "title": "Simulated deposit received",
+     "message": "₹25,000.00 (simulated) was added to your wallet.",
+     "data": {
+      "transactionId": "6b0ee051932af4c612e197b8",
+      "reference": "FF-20261201-GHQ8Z2NK",
+      "amount": 2500000,
+      "currency": "INR"
+     },
+     "isRead": false,
+     "readAt": null,
+     "createdAt": "2026-12-01T14:57:23.452Z"
+    },
+    {
+     "id": "6b0ee05344a8674742379fb7",
+     "type": "MONEY_SENT",
+     "title": "Money sent",
+     "message": "You sent ₹450.00 to Diya Patel.",
+     "data": {
+      "transactionId": "6b0ee051932af4c612e197d8",
+      "reference": "FF-20261201-26PJBA5F",
+      "amount": 45000,
+      "currency": "INR"
+     },
+     "isRead": false,
+     "readAt": null,
+     "createdAt": "2026-12-01T14:57:23.451Z"
+    }
+   ],
+   "pagination": {
+    "page": 1,
+    "limit": 20,
+    "total": 5,
+    "totalPages": 1
+   }
+  },
+  "/transfers": {
+   "items": [
+    {
+     "id": "6b0ee051932af4c612e197ea",
+     "reference": "FF-20261201-HSSETYPK",
+     "type": "TRANSFER",
+     "status": "COMPLETED",
+     "simulated": false,
+     "amount": 99900,
+     "amountFormatted": "₹999.00",
+     "currency": "INR",
+     "direction": "DEBIT",
+     "counterparty": {
+      "walletId": "6b0ee051932af4c612e197cb",
+      "name": "Kabir Singh"
+     },
+     "from": {
+      "walletId": "6b0ee051932af4c612e197b1",
+      "name": "Aarav Sharma"
+     },
+     "to": {
+      "walletId": "6b0ee051932af4c612e197cb",
+      "name": "Kabir Singh"
+     },
+     "description": "Concert",
+     "failureCode": null,
+     "failureReason": null,
+     "relatedTransactionId": null,
+     "refundTransactionId": null,
+     "refundedAt": null,
+     "createdAt": "2026-12-01T14:57:21.980Z",
+     "completedAt": "2026-12-01T14:57:21.983Z",
+     "failedAt": null
+    },
+    {
+     "id": "6b0ee051932af4c612e197e4",
+     "reference": "FF-20261201-2G5K2RM4",
+     "type": "TRANSFER",
+     "status": "COMPLETED",
+     "simulated": false,
+     "amount": 30000,
+     "amountFormatted": "₹300.00",
+     "currency": "INR",
+     "direction": "CREDIT",
+     "counterparty": {
+      "walletId": "6b0ee051932af4c612e197cb",
+      "name": "Kabir Singh"
+     },
+     "from": {
+      "walletId": "6b0ee051932af4c612e197cb",
+      "name": "Kabir Singh"
+     },
+     "to": {
+      "walletId": "6b0ee051932af4c612e197b1",
+      "name": "Aarav Sharma"
+     },
+     "description": "Rent share",
+     "failureCode": null,
+     "failureReason": null,
+     "relatedTransactionId": null,
+     "refundTransactionId": null,
+     "refundedAt": null,
+     "createdAt": "2026-12-01T14:57:21.970Z",
+     "completedAt": "2026-12-01T14:57:21.973Z",
+     "failedAt": null
+    },
+    {
+     "id": "6b0ee051932af4c612e197d8",
+     "reference": "FF-20261201-26PJBA5F",
+     "type": "TRANSFER",
+     "status": "COMPLETED",
+     "simulated": false,
+     "amount": 45000,
+     "amountFormatted": "₹450.00",
+     "currency": "INR",
+     "direction": "DEBIT",
+     "counterparty": {
+      "walletId": "6b0ee051932af4c612e197be",
+      "name": "Diya Patel"
+     },
+     "from": {
+      "walletId": "6b0ee051932af4c612e197b1",
+      "name": "Aarav Sharma"
+     },
+     "to": {
+      "walletId": "6b0ee051932af4c612e197be",
+      "name": "Diya Patel"
+     },
+     "description": "Dinner split",
+     "failureCode": null,
+     "failureReason": null,
+     "relatedTransactionId": null,
+     "refundTransactionId": null,
+     "refundedAt": null,
+     "createdAt": "2026-12-01T14:57:21.952Z",
+     "completedAt": "2026-12-01T14:57:21.956Z",
+     "failedAt": null
+    }
+   ],
+   "pagination": {
+    "page": 1,
+    "limit": 20,
+    "total": 3,
+    "totalPages": 1
+   }
+  },
+  "/transfers/6b0ee051932af4c612e197ea": {
+   "id": "6b0ee051932af4c612e197ea",
+   "reference": "FF-20261201-HSSETYPK",
+   "type": "TRANSFER",
+   "status": "COMPLETED",
+   "simulated": false,
+   "amount": 99900,
+   "amountFormatted": "₹999.00",
+   "currency": "INR",
+   "direction": "DEBIT",
+   "counterparty": {
+    "walletId": "6b0ee051932af4c612e197cb",
+    "name": "Kabir Singh"
+   },
+   "from": {
+    "walletId": "6b0ee051932af4c612e197b1",
+    "name": "Aarav Sharma"
+   },
+   "to": {
+    "walletId": "6b0ee051932af4c612e197cb",
+    "name": "Kabir Singh"
+   },
+   "description": "Concert",
+   "failureCode": null,
+   "failureReason": null,
+   "relatedTransactionId": null,
+   "refundTransactionId": null,
+   "refundedAt": null,
+   "createdAt": "2026-12-01T14:57:21.980Z",
+   "completedAt": "2026-12-01T14:57:21.983Z",
+   "failedAt": null,
+   "refundable": false,
+   "ledgerEntries": [
+    {
+     "id": "6b0ee051932af4c612e197eb",
+     "transactionId": "6b0ee051932af4c612e197ea",
+     "transactionReference": "FF-20261201-HSSETYPK",
+     "transactionType": "TRANSFER",
+     "walletId": "6b0ee051932af4c612e197b1",
+     "direction": "DEBIT",
+     "amount": 99900,
+     "amountFormatted": "₹999.00",
+     "currency": "INR",
+     "balanceAfter": 2385100,
+     "balanceAfterFormatted": "₹23,851.00",
+     "sequence": 4,
+     "description": "Concert",
+     "createdAt": "2026-12-01T14:57:21.984Z"
+    }
+   ],
+   "ledger": {
+    "totalDebit": 99900,
+    "totalCredit": 99900,
+    "balanced": true
+   }
+  },
+  "/admin/dashboard": {
+   "users": {
+    "total": 6,
+    "active": 6,
+    "suspended": 0,
+    "closed": 0,
+    "newToday": 6
+   },
+   "wallets": {
+    "total": 6,
+    "active": 6,
+    "frozen": 0
+   },
+   "transfers": {
+    "total": 6,
+    "completed": 6,
+    "failed": 0,
+    "processing": 0,
+    "today": {
+     "completed": 6,
+     "failed": 0
+    }
+   },
+   "simulatedVolume": {
+    "INR": 311633
+   },
+   "suspiciousActivity": {
+    "open": 0,
+    "bySeverity": {}
+   },
+   "outbox": {
+    "counts": {
+     "PENDING": 0,
+     "PROCESSING": 0,
+     "PUBLISHED": 22,
+     "FAILED": 0
+    },
+    "backlog": 0,
+    "oldestPendingSeconds": 0
+   },
+   "lastReconciliation": {
+    "id": "6b0ee07644a867474237a00a",
+    "scope": "FULL",
+    "walletId": null,
+    "trigger": "MANUAL",
+    "triggeredBy": "6b0ee051932af4c612e197a9",
+    "status": "COMPLETED",
+    "healthy": true,
+    "startedAt": "2026-12-01T14:57:58.733Z",
+    "completedAt": "2026-12-01T14:57:58.750Z",
+    "durationMs": 17,
+    "summary": {
+     "walletsChecked": 8,
+     "transactionsChecked": 9,
+     "ledgerEntriesChecked": 18,
+     "totalDebits": 5110856,
+     "totalCredits": 5110856,
+     "netByCurrency": {
+      "INR": 0,
+      "USD": 0
+     },
+     "discrepancyCount": 0,
+     "byType": {}
+    },
+    "error": null
+   },
+   "daily": [
+    {
+     "day": "2026-11-18",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0
+    },
+    {
+     "day": "2026-11-19",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0
+    },
+    {
+     "day": "2026-11-20",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0
+    },
+    {
+     "day": "2026-11-21",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0
+    },
+    {
+     "day": "2026-11-22",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0
+    },
+    {
+     "day": "2026-11-23",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0
+    },
+    {
+     "day": "2026-11-24",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0
+    },
+    {
+     "day": "2026-11-25",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0
+    },
+    {
+     "day": "2026-11-26",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0
+    },
+    {
+     "day": "2026-11-27",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0
+    },
+    {
+     "day": "2026-11-28",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0
+    },
+    {
+     "day": "2026-11-29",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0
+    },
+    {
+     "day": "2026-11-30",
+     "deposits": 0,
+     "newUsers": 0,
+     "refunds": 0,
+     "riskFlagsRaised": 0,
+     "transferVolume": {},
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "withdrawals": 0
+    },
+    {
+     "day": "2026-12-01",
+     "transfersCompleted": 6,
+     "transfersFailed": 0,
+     "transferVolume": {
+      "INR": 311633
+     },
+     "deposits": 4,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 6,
+     "riskFlagsRaised": 0
+    }
+   ],
+   "generatedAt": "2026-12-01T15:05:51.295Z"
+  },
+  "/admin/analytics": {
+   "days": 30,
+   "daily": [
+    {
+     "day": "2026-11-02",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0,
+     "totalUsers": 0
+    },
+    {
+     "day": "2026-11-03",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0,
+     "totalUsers": 0
+    },
+    {
+     "day": "2026-11-04",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0,
+     "totalUsers": 0
+    },
+    {
+     "day": "2026-11-05",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0,
+     "totalUsers": 0
+    },
+    {
+     "day": "2026-11-06",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0,
+     "totalUsers": 0
+    },
+    {
+     "day": "2026-11-07",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0,
+     "totalUsers": 0
+    },
+    {
+     "day": "2026-11-08",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0,
+     "totalUsers": 0
+    },
+    {
+     "day": "2026-11-09",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0,
+     "totalUsers": 0
+    },
+    {
+     "day": "2026-11-10",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0,
+     "totalUsers": 0
+    },
+    {
+     "day": "2026-11-11",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0,
+     "totalUsers": 0
+    },
+    {
+     "day": "2026-11-12",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0,
+     "totalUsers": 0
+    },
+    {
+     "day": "2026-11-13",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0,
+     "totalUsers": 0
+    },
+    {
+     "day": "2026-11-14",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0,
+     "totalUsers": 0
+    },
+    {
+     "day": "2026-11-15",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0,
+     "totalUsers": 0
+    },
+    {
+     "day": "2026-11-16",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0,
+     "totalUsers": 0
+    },
+    {
+     "day": "2026-11-17",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0,
+     "totalUsers": 0
+    },
+    {
+     "day": "2026-11-18",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0,
+     "totalUsers": 0
+    },
+    {
+     "day": "2026-11-19",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0,
+     "totalUsers": 0
+    },
+    {
+     "day": "2026-11-20",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0,
+     "totalUsers": 0
+    },
+    {
+     "day": "2026-11-21",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0,
+     "totalUsers": 0
+    },
+    {
+     "day": "2026-11-22",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0,
+     "totalUsers": 0
+    },
+    {
+     "day": "2026-11-23",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0,
+     "totalUsers": 0
+    },
+    {
+     "day": "2026-11-24",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0,
+     "totalUsers": 0
+    },
+    {
+     "day": "2026-11-25",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0,
+     "totalUsers": 0
+    },
+    {
+     "day": "2026-11-26",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0,
+     "totalUsers": 0
+    },
+    {
+     "day": "2026-11-27",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0,
+     "totalUsers": 0
+    },
+    {
+     "day": "2026-11-28",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0,
+     "totalUsers": 0
+    },
+    {
+     "day": "2026-11-29",
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "transferVolume": {},
+     "deposits": 0,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 0,
+     "riskFlagsRaised": 0,
+     "totalUsers": 0
+    },
+    {
+     "day": "2026-11-30",
+     "deposits": 0,
+     "newUsers": 0,
+     "refunds": 0,
+     "riskFlagsRaised": 0,
+     "transferVolume": {},
+     "transfersCompleted": 0,
+     "transfersFailed": 0,
+     "withdrawals": 0,
+     "totalUsers": 0
+    },
+    {
+     "day": "2026-12-01",
+     "transfersCompleted": 6,
+     "transfersFailed": 0,
+     "transferVolume": {
+      "INR": 311633
+     },
+     "deposits": 4,
+     "withdrawals": 0,
+     "refunds": 0,
+     "newUsers": 6,
+     "riskFlagsRaised": 0,
+     "totalUsers": 6
+    }
+   ]
+  },
+  "/admin/settings/transfer-limits": {
+   "minAmount": 100,
+   "maxAmount": 10000000,
+   "dailyAmountLimit": 20000000,
+   "dailyCountLimit": 50,
+   "newAccountAgeDays": 7,
+   "newAccountMaxAmount": 2500000,
+   "newAccountDailyAmountLimit": 5000000,
+   "largeTransferThreshold": 5000000,
+   "version": 0
+  },
+  "/admin/system/health": {
+   "health": {
+    "status": "up",
+    "ready": true,
+    "uptimeSeconds": 422,
+    "timestamp": "2026-12-01T15:05:51.327Z",
+    "components": {
+     "mongodb": {
+      "status": "up",
+      "latencyMs": 2,
+      "critical": true
+     },
+     "redis": {
+      "status": "up",
+      "latencyMs": 1,
+      "critical": false
+     },
+     "eventBus": {
+      "status": "up",
+      "details": {
+       "brokers": [
+        "kafka:9092"
+       ],
+       "producerReady": true,
+       "consumers": [
+        "analytics",
+        "notifications",
+        "risk"
+       ]
+      },
+      "critical": false
+     },
+     "outbox": {
+      "status": "up",
+      "details": {
+       "counts": {
+        "PENDING": 0,
+        "PROCESSING": 0,
+        "PUBLISHED": 22,
+        "FAILED": 0
+       },
+       "backlog": 0,
+       "oldestPendingSeconds": 0
+      },
+      "critical": false
+     }
+    }
+   },
+   "eventBus": {
+    "transport": "kafka",
+    "consumerLag": {
+     "notifications": {
+      "finflow.user.registered": 0,
+      "finflow.transfer.completed": 0,
+      "finflow.transfer.failed": 0,
+      "finflow.refund.completed": 0,
+      "finflow.deposit.completed": 0,
+      "finflow.withdrawal.completed": 0,
+      "finflow.wallet.frozen": 0,
+      "finflow.wallet.unfrozen": 0,
+      "finflow.user.status-changed": 0,
+      "finflow.security.alert": 0
+     },
+     "risk": {
+      "finflow.transfer.completed": 0,
+      "finflow.transfer.failed": 0
+     },
+     "analytics": {
+      "finflow.user.registered": 0,
+      "finflow.transfer.completed": 0,
+      "finflow.transfer.failed": 0,
+      "finflow.refund.completed": 0,
+      "finflow.deposit.completed": 0,
+      "finflow.withdrawal.completed": 0,
+      "finflow.wallet.frozen": 0,
+      "finflow.wallet.unfrozen": 0,
+      "finflow.risk.suspicious-activity": 0
+     }
+    }
+   },
+   "outbox": {
+    "counts": {
+     "PENDING": 0,
+     "PROCESSING": 0,
+     "PUBLISHED": 22,
+     "FAILED": 0
+    },
+    "backlog": 0,
+    "oldestPendingSeconds": 0
+   },
+   "jobs": [
+    {
+     "name": "daily-summaries",
+     "running": false,
+     "owner": "1a1ccf086eab:6:a9efa5ec",
+     "lastStatus": "SUCCESS",
+     "lastStartedAt": "2026-12-01T14:57:24.243Z",
+     "lastFinishedAt": "2026-12-01T14:57:24.266Z",
+     "lastDurationMs": 17,
+     "lastError": null,
+     "lastResult": {
+      "days": [
+       "2026-11-30",
+       "2026-12-01"
+      ]
+     },
+     "nextRunAt": "2026-12-01T15:57:24.249Z",
+     "runs": 1
+    },
+    {
+     "name": "idempotency-maintenance",
+     "running": false,
+     "owner": "1a1ccf086eab:6:a9efa5ec",
+     "lastStatus": "SUCCESS",
+     "lastStartedAt": "2026-12-01T14:57:24.452Z",
+     "lastFinishedAt": "2026-12-01T14:57:24.468Z",
+     "lastDurationMs": 6,
+     "lastError": null,
+     "lastResult": {
+      "purged": 0,
+      "stuck": 0
+     },
+     "nextRunAt": "2026-12-01T15:57:24.462Z",
+     "runs": 1
+    },
+    {
+     "name": "outbox-monitor",
+     "running": false,
+     "owner": "1a1ccf086eab:7:aae721f1",
+     "lastStatus": "SUCCESS",
+     "lastStartedAt": "2026-12-01T15:04:51.742Z",
+     "lastFinishedAt": "2026-12-01T15:04:51.752Z",
+     "lastDurationMs": 3,
+     "lastError": null,
+     "lastResult": {
+      "counts": {
+       "PENDING": 0,
+       "PROCESSING": 0,
+       "PUBLISHED": 22,
+       "FAILED": 0
+      },
+      "backlog": 0,
+      "oldestPendingSeconds": 0
+     },
+     "nextRunAt": "2026-12-01T15:05:51.749Z",
+     "runs": 8
+    },
+    {
+     "name": "reconciliation",
+     "running": false,
+     "owner": "1a1ccf086eab:6:a9efa5ec",
+     "lastStatus": "SUCCESS",
+     "lastStartedAt": "2026-12-01T14:57:25.069Z",
+     "lastFinishedAt": "2026-12-01T14:57:25.106Z",
+     "lastDurationMs": 31,
+     "lastError": null,
+     "lastResult": {
+      "reportId": "6b0ee05544a8674742379fdc",
+      "discrepancies": 0
+     },
+     "nextRunAt": "2026-12-01T15:27:25.075Z",
+     "runs": 1
+    },
+    {
+     "name": "risk-aggregation",
+     "running": false,
+     "owner": "1a1ccf086eab:6:a9efa5ec",
+     "lastStatus": "SUCCESS",
+     "lastStartedAt": "2026-12-01T14:57:24.911Z",
+     "lastFinishedAt": "2026-12-01T14:57:24.922Z",
+     "lastDurationMs": 5,
+     "lastError": null,
+     "lastResult": {
+      "openBySeverity": {},
+      "escalatedUsers": 0
+     },
+     "nextRunAt": "2026-12-01T15:12:24.917Z",
+     "runs": 1
+    },
+    {
+     "name": "session-cleanup",
+     "running": false,
+     "owner": "1a1ccf086eab:6:a9efa5ec",
+     "lastStatus": "SUCCESS",
+     "lastStartedAt": "2026-12-01T14:57:23.577Z",
+     "lastFinishedAt": "2026-12-01T14:57:23.580Z",
+     "lastDurationMs": 1,
+     "lastError": null,
+     "lastResult": {
+      "purgedRevokedSessions": 0
+     },
+     "nextRunAt": "2026-12-01T20:57:23.579Z",
+     "runs": 1
+    },
+    {
+     "name": "stale-transaction-recovery",
+     "running": false,
+     "owner": "1a1ccf086eab:7:aae721f1",
+     "lastStatus": "SUCCESS",
+     "lastStartedAt": "2026-12-01T15:02:52.144Z",
+     "lastFinishedAt": "2026-12-01T15:02:52.160Z",
+     "lastDurationMs": 10,
+     "lastError": null,
+     "lastResult": {
+      "scanned": 0,
+      "cancelled": 0,
+      "skipped": 0
+     },
+     "nextRunAt": "2026-12-01T15:07:52.150Z",
+     "runs": 2
+    }
+   ],
+   "process": {
+    "pid": 7,
+    "node": "v24.23.0",
+    "uptimeSeconds": 422,
+    "memoryMb": {
+     "rss": 146,
+     "heapUsed": 48
+    },
+    "loadAverage": [
+     0.29,
+     0.37,
+     0.36
+    ],
+    "hostname": "1a1ccf086eab"
+   }
+  },
+  "/admin/users": {
+   "items": [
+    {
+     "id": "6b0ee06844a8674742379fe8",
+     "fullName": "Smoke Receiver",
+     "email": "smoke.b.1796137063@example.com",
+     "role": "USER",
+     "status": "ACTIVE",
+     "createdAt": "2026-12-01T14:57:44.261Z",
+     "lastLoginAt": null,
+     "passwordChangedAt": null,
+     "statusReason": null,
+     "failedLoginAttempts": 0,
+     "lockedUntil": null,
+     "limitsOverride": null,
+     "updatedAt": "2026-12-01T14:57:44.261Z",
+     "wallet": {
+      "id": "6b0ee06844a8674742379fe9",
+      "balance": 123456,
+      "currency": "INR",
+      "status": "ACTIVE"
+     }
+    },
+    {
+     "id": "6b0ee06844a8674742379fde",
+     "fullName": "Smoke Sender",
+     "email": "smoke.a.1796137063@example.com",
+     "role": "USER",
+     "status": "ACTIVE",
+     "createdAt": "2026-12-01T14:57:44.045Z",
+     "lastLoginAt": null,
+     "passwordChangedAt": null,
+     "statusReason": null,
+     "failedLoginAttempts": 0,
+     "lockedUntil": null,
+     "limitsOverride": null,
+     "updatedAt": "2026-12-01T14:57:44.045Z",
+     "wallet": {
+      "id": "6b0ee06844a8674742379fdf",
+      "balance": 376544,
+      "currency": "INR",
+      "status": "ACTIVE"
+     }
+    },
+    {
+     "id": "6b0ee051932af4c612e197ca",
+     "fullName": "Kabir Singh",
+     "email": "kabir@finflow.local",
+     "role": "USER",
+     "status": "ACTIVE",
+     "createdAt": "2026-12-01T14:57:21.935Z",
+     "lastLoginAt": "2026-12-01T14:58:27.408Z",
+     "passwordChangedAt": null,
+     "statusReason": null,
+     "failedLoginAttempts": 0,
+     "lockedUntil": null,
+     "limitsOverride": null,
+     "updatedAt": "2026-12-01T14:58:27.409Z",
+     "wallet": {
+      "id": "6b0ee051932af4c612e197cb",
+      "balance": 681623,
+      "currency": "INR",
+      "status": "ACTIVE"
+     }
+    },
+    {
+     "id": "6b0ee051932af4c612e197bd",
+     "fullName": "Diya Patel",
+     "email": "diya@finflow.local",
+     "role": "USER",
+     "status": "ACTIVE",
+     "createdAt": "2026-12-01T14:57:21.738Z",
+     "lastLoginAt": "2026-12-01T14:58:27.616Z",
+     "passwordChangedAt": null,
+     "statusReason": null,
+     "failedLoginAttempts": 0,
+     "lockedUntil": null,
+     "limitsOverride": null,
+     "updatedAt": "2026-12-01T14:58:27.617Z",
+     "wallet": {
+      "id": "6b0ee051932af4c612e197be",
+      "balance": 1233277,
+      "currency": "INR",
+      "status": "ACTIVE"
+     }
+    },
+    {
+     "id": "6b0ee051932af4c612e197b0",
+     "fullName": "Aarav Sharma",
+     "email": "aarav@finflow.local",
+     "role": "USER",
+     "status": "ACTIVE",
+     "createdAt": "2026-12-01T14:57:21.533Z",
+     "lastLoginAt": "2026-12-01T15:05:50.959Z",
+     "passwordChangedAt": null,
+     "statusReason": null,
+     "failedLoginAttempts": 0,
+     "lockedUntil": null,
+     "limitsOverride": null,
+     "updatedAt": "2026-12-01T15:05:50.959Z",
+     "wallet": {
+      "id": "6b0ee051932af4c612e197b1",
+      "balance": 2385100,
+      "currency": "INR",
+      "status": "ACTIVE"
+     }
+    },
+    {
+     "id": "6b0ee051932af4c612e197a9",
+     "fullName": "FinFlow Administrator",
+     "email": "admin@finflow.local",
+     "role": "ADMIN",
+     "status": "ACTIVE",
+     "createdAt": "2026-12-01T14:57:21.308Z",
+     "lastLoginAt": "2026-12-01T15:05:51.207Z",
+     "passwordChangedAt": null,
+     "statusReason": null,
+     "failedLoginAttempts": 0,
+     "lockedUntil": null,
+     "limitsOverride": null,
+     "updatedAt": "2026-12-01T15:05:51.207Z",
+     "wallet": {
+      "id": "6b0ee051932af4c612e197aa",
+      "balance": 0,
+      "currency": "INR",
+      "status": "ACTIVE"
+     }
+    }
+   ],
+   "pagination": {
+    "page": 1,
+    "limit": 20,
+    "total": 6,
+    "totalPages": 1
+   }
+  },
+  "/admin/wallets": {
+   "items": [
+    {
+     "id": "6b0ee051932af4c612e197cb",
+     "userId": "6b0ee051932af4c612e197ca",
+     "type": "USER",
+     "currency": "INR",
+     "balance": 681623,
+     "balanceFormatted": "₹6,816.23",
+     "status": "ACTIVE",
+     "version": 5,
+     "frozenReason": null,
+     "frozenAt": null,
+     "createdAt": "2026-12-01T14:57:21.936Z",
+     "updatedAt": "2026-12-01T14:58:27.680Z",
+     "owner": {
+      "id": "6b0ee051932af4c612e197ca",
+      "fullName": "Kabir Singh",
+      "email": "kabir@finflow.local",
+      "status": "ACTIVE"
+     }
+    },
+    {
+     "id": "6b0ee051932af4c612e197be",
+     "userId": "6b0ee051932af4c612e197bd",
+     "type": "USER",
+     "currency": "INR",
+     "balance": 1233277,
+     "balanceFormatted": "₹12,332.77",
+     "status": "ACTIVE",
+     "version": 4,
+     "frozenReason": null,
+     "frozenAt": null,
+     "createdAt": "2026-12-01T14:57:21.739Z",
+     "updatedAt": "2026-12-01T14:58:27.678Z",
+     "owner": {
+      "id": "6b0ee051932af4c612e197bd",
+      "fullName": "Diya Patel",
+      "email": "diya@finflow.local",
+      "status": "ACTIVE"
+     }
+    },
+    {
+     "id": "6b0ee06844a8674742379fdf",
+     "userId": "6b0ee06844a8674742379fde",
+     "type": "USER",
+     "currency": "INR",
+     "balance": 376544,
+     "balanceFormatted": "₹3,765.44",
+     "status": "ACTIVE",
+     "version": 2,
+     "frozenReason": null,
+     "frozenAt": null,
+     "createdAt": "2026-12-01T14:57:44.048Z",
+     "updatedAt": "2026-12-01T14:57:44.498Z",
+     "owner": {
+      "id": "6b0ee06844a8674742379fde",
+      "fullName": "Smoke Sender",
+      "email": "smoke.a.1796137063@example.com",
+      "status": "ACTIVE"
+     }
+    },
+    {
+     "id": "6b0ee06844a8674742379fe9",
+     "userId": "6b0ee06844a8674742379fe8",
+     "type": "USER",
+     "currency": "INR",
+     "balance": 123456,
+     "balanceFormatted": "₹1,234.56",
+     "status": "ACTIVE",
+     "version": 1,
+     "frozenReason": null,
+     "frozenAt": null,
+     "createdAt": "2026-12-01T14:57:44.263Z",
+     "updatedAt": "2026-12-01T14:57:44.498Z",
+     "owner": {
+      "id": "6b0ee06844a8674742379fe8",
+      "fullName": "Smoke Receiver",
+      "email": "smoke.b.1796137063@example.com",
+      "status": "ACTIVE"
+     }
+    },
+    {
+     "id": "6b0ee051932af4c612e197b1",
+     "userId": "6b0ee051932af4c612e197b0",
+     "type": "USER",
+     "currency": "INR",
+     "balance": 2385100,
+     "balanceFormatted": "₹23,851.00",
+     "status": "ACTIVE",
+     "version": 4,
+     "frozenReason": null,
+     "frozenAt": null,
+     "createdAt": "2026-12-01T14:57:21.534Z",
+     "updatedAt": "2026-12-01T14:57:21.982Z",
+     "owner": {
+      "id": "6b0ee051932af4c612e197b0",
+      "fullName": "Aarav Sharma",
+      "email": "aarav@finflow.local",
+      "status": "ACTIVE"
+     }
+    },
+    {
+     "id": "6b0ee051932af4c612e197aa",
+     "userId": "6b0ee051932af4c612e197a9",
+     "type": "USER",
+     "currency": "INR",
+     "balance": 0,
+     "balanceFormatted": "₹0.00",
+     "status": "ACTIVE",
+     "version": 0,
+     "frozenReason": null,
+     "frozenAt": null,
+     "createdAt": "2026-12-01T14:57:21.311Z",
+     "updatedAt": "2026-12-01T14:57:21.311Z",
+     "owner": {
+      "id": "6b0ee051932af4c612e197a9",
+      "fullName": "FinFlow Administrator",
+      "email": "admin@finflow.local",
+      "status": "ACTIVE"
+     }
+    }
+   ],
+   "pagination": {
+    "page": 1,
+    "limit": 20,
+    "total": 6,
+    "totalPages": 1
+   }
+  },
+  "/admin/transactions": {
+   "items": [
+    {
+     "id": "6b0ee09344a867474237a013",
+     "reference": "FF-20261201-XM5YKGMQ",
+     "type": "TRANSFER",
+     "status": "COMPLETED",
+     "simulated": false,
+     "amount": 777,
+     "amountFormatted": "₹7.77",
+     "currency": "INR",
+     "direction": null,
+     "counterparty": null,
+     "from": {
+      "walletId": "6b0ee051932af4c612e197cb",
+      "name": "Kabir Singh",
+      "userId": "6b0ee051932af4c612e197ca"
+     },
+     "to": {
+      "walletId": "6b0ee051932af4c612e197be",
+      "name": "Diya Patel",
+      "userId": "6b0ee051932af4c612e197bd"
+     },
+     "description": "ws check",
+     "failureCode": null,
+     "failureReason": null,
+     "relatedTransactionId": null,
+     "refundTransactionId": null,
+     "refundedAt": null,
+     "createdAt": "2026-12-01T14:58:27.673Z",
+     "completedAt": "2026-12-01T14:58:27.681Z",
+     "failedAt": null
+    },
+    {
+     "id": "6b0ee06844a8674742379ffc",
+     "reference": "FF-20261201-XV05DC00",
+     "type": "TRANSFER",
+     "status": "COMPLETED",
+     "simulated": false,
+     "amount": 123456,
+     "amountFormatted": "₹1,234.56",
+     "currency": "INR",
+     "direction": null,
+     "counterparty": null,
+     "from": {
+      "walletId": "6b0ee06844a8674742379fdf",
+      "name": "Smoke Sender",
+      "userId": "6b0ee06844a8674742379fde"
+     },
+     "to": {
+      "walletId": "6b0ee06844a8674742379fe9",
+      "name": "Smoke Receiver",
+      "userId": "6b0ee06844a8674742379fe8"
+     },
+     "description": "smoke",
+     "failureCode": null,
+     "failureReason": null,
+     "relatedTransactionId": null,
+     "refundTransactionId": null,
+     "refundedAt": null,
+     "createdAt": "2026-12-01T14:57:44.495Z",
+     "completedAt": "2026-12-01T14:57:44.499Z",
+     "failedAt": null
+    },
+    {
+     "id": "6b0ee06844a8674742379ff3",
+     "reference": "FF-20261201-0JF7VBQS",
+     "type": "DEPOSIT_SIMULATION",
+     "status": "COMPLETED",
+     "simulated": true,
+     "amount": 500000,
+     "amountFormatted": "₹5,000.00",
+     "currency": "INR",
+     "direction": null,
+     "counterparty": null,
+     "from": {
+      "walletId": "6b0ee0511097368f80cc1791",
+      "name": "FinFlow Simulated Bank",
+      "userId": null
+     },
+     "to": {
+      "walletId": "6b0ee06844a8674742379fdf",
+      "name": "Smoke Sender",
+      "userId": "6b0ee06844a8674742379fde"
+     },
+     "description": "Simulated deposit",
+     "failureCode": null,
+     "failureReason": null,
+     "relatedTransactionId": null,
+     "refundTransactionId": null,
+     "refundedAt": null,
+     "createdAt": "2026-12-01T14:57:44.458Z",
+     "completedAt": "2026-12-01T14:57:44.467Z",
+     "failedAt": null
+    },
+    {
+     "id": "6b0ee051932af4c612e197ea",
+     "reference": "FF-20261201-HSSETYPK",
+     "type": "TRANSFER",
+     "status": "COMPLETED",
+     "simulated": false,
+     "amount": 99900,
+     "amountFormatted": "₹999.00",
+     "currency": "INR",
+     "direction": null,
+     "counterparty": null,
+     "from": {
+      "walletId": "6b0ee051932af4c612e197b1",
+      "name": "Aarav Sharma",
+      "userId": "6b0ee051932af4c612e197b0"
+     },
+     "to": {
+      "walletId": "6b0ee051932af4c612e197cb",
+      "name": "Kabir Singh",
+      "userId": "6b0ee051932af4c612e197ca"
+     },
+     "description": "Concert",
+     "failureCode": null,
+     "failureReason": null,
+     "relatedTransactionId": null,
+     "refundTransactionId": null,
+     "refundedAt": null,
+     "createdAt": "2026-12-01T14:57:21.980Z",
+     "completedAt": "2026-12-01T14:57:21.983Z",
+     "failedAt": null
+    },
+    {
+     "id": "6b0ee051932af4c612e197e4",
+     "reference": "FF-20261201-2G5K2RM4",
+     "type": "TRANSFER",
+     "status": "COMPLETED",
+     "simulated": false,
+     "amount": 30000,
+     "amountFormatted": "₹300.00",
+     "currency": "INR",
+     "direction": null,
+     "counterparty": null,
+     "from": {
+      "walletId": "6b0ee051932af4c612e197cb",
+      "name": "Kabir Singh",
+      "userId": "6b0ee051932af4c612e197ca"
+     },
+     "to": {
+      "walletId": "6b0ee051932af4c612e197b1",
+      "name": "Aarav Sharma",
+      "userId": "6b0ee051932af4c612e197b0"
+     },
+     "description": "Rent share",
+     "failureCode": null,
+     "failureReason": null,
+     "relatedTransactionId": null,
+     "refundTransactionId": null,
+     "refundedAt": null,
+     "createdAt": "2026-12-01T14:57:21.970Z",
+     "completedAt": "2026-12-01T14:57:21.973Z",
+     "failedAt": null
+    },
+    {
+     "id": "6b0ee051932af4c612e197de",
+     "reference": "FF-20261201-QEKFHAHD",
+     "type": "TRANSFER",
+     "status": "COMPLETED",
+     "simulated": false,
+     "amount": 12500,
+     "amountFormatted": "₹125.00",
+     "currency": "INR",
+     "direction": null,
+     "counterparty": null,
+     "from": {
+      "walletId": "6b0ee051932af4c612e197be",
+      "name": "Diya Patel",
+      "userId": "6b0ee051932af4c612e197bd"
+     },
+     "to": {
+      "walletId": "6b0ee051932af4c612e197cb",
+      "name": "Kabir Singh",
+      "userId": "6b0ee051932af4c612e197ca"
+     },
+     "description": "Movie tickets",
+     "failureCode": null,
+     "failureReason": null,
+     "relatedTransactionId": null,
+     "refundTransactionId": null,
+     "refundedAt": null,
+     "createdAt": "2026-12-01T14:57:21.963Z",
+     "completedAt": "2026-12-01T14:57:21.965Z",
+     "failedAt": null
+    },
+    {
+     "id": "6b0ee051932af4c612e197d8",
+     "reference": "FF-20261201-26PJBA5F",
+     "type": "TRANSFER",
+     "status": "COMPLETED",
+     "simulated": false,
+     "amount": 45000,
+     "amountFormatted": "₹450.00",
+     "currency": "INR",
+     "direction": null,
+     "counterparty": null,
+     "from": {
+      "walletId": "6b0ee051932af4c612e197b1",
+      "name": "Aarav Sharma",
+      "userId": "6b0ee051932af4c612e197b0"
+     },
+     "to": {
+      "walletId": "6b0ee051932af4c612e197be",
+      "name": "Diya Patel",
+      "userId": "6b0ee051932af4c612e197bd"
+     },
+     "description": "Dinner split",
+     "failureCode": null,
+     "failureReason": null,
+     "relatedTransactionId": null,
+     "refundTransactionId": null,
+     "refundedAt": null,
+     "createdAt": "2026-12-01T14:57:21.952Z",
+     "completedAt": "2026-12-01T14:57:21.956Z",
+     "failedAt": null
+    },
+    {
+     "id": "6b0ee051932af4c612e197d2",
+     "reference": "FF-20261201-7V9EXHH6",
+     "type": "DEPOSIT_SIMULATION",
+     "status": "COMPLETED",
+     "simulated": true,
+     "amount": 600000,
+     "amountFormatted": "₹6,000.00",
+     "currency": "INR",
+     "direction": null,
+     "counterparty": null,
+     "from": {
+      "walletId": "6b0ee0511097368f80cc1791",
+      "name": "FinFlow Simulated Bank",
+      "userId": null
+     },
+     "to": {
+      "walletId": "6b0ee051932af4c612e197cb",
+      "name": "Kabir Singh",
+      "userId": "6b0ee051932af4c612e197ca"
+     },
+     "description": "Opening balance (simulated)",
+     "failureCode": null,
+     "failureReason": null,
+     "relatedTransactionId": null,
+     "refundTransactionId": null,
+     "refundedAt": null,
+     "createdAt": "2026-12-01T14:57:21.943Z",
+     "completedAt": "2026-12-01T14:57:21.946Z",
+     "failedAt": null
+    },
+    {
+     "id": "6b0ee051932af4c612e197c5",
+     "reference": "FF-20261201-MMQKA7FG",
+     "type": "DEPOSIT_SIMULATION",
+     "status": "COMPLETED",
+     "simulated": true,
+     "amount": 1200000,
+     "amountFormatted": "₹12,000.00",
+     "currency": "INR",
+     "direction": null,
+     "counterparty": null,
+     "from": {
+      "walletId": "6b0ee0511097368f80cc1791",
+      "name": "FinFlow Simulated Bank",
+      "userId": null
+     },
+     "to": {
+      "walletId": "6b0ee051932af4c612e197be",
+      "name": "Diya Patel",
+      "userId": "6b0ee051932af4c612e197bd"
+     },
+     "description": "Opening balance (simulated)",
+     "failureCode": null,
+     "failureReason": null,
+     "relatedTransactionId": null,
+     "refundTransactionId": null,
+     "refundedAt": null,
+     "createdAt": "2026-12-01T14:57:21.746Z",
+     "completedAt": "2026-12-01T14:57:21.749Z",
+     "failedAt": null
+    },
+    {
+     "id": "6b0ee051932af4c612e197b8",
+     "reference": "FF-20261201-GHQ8Z2NK",
+     "type": "DEPOSIT_SIMULATION",
+     "status": "COMPLETED",
+     "simulated": true,
+     "amount": 2500000,
+     "amountFormatted": "₹25,000.00",
+     "currency": "INR",
+     "direction": null,
+     "counterparty": null,
+     "from": {
+      "walletId": "6b0ee0511097368f80cc1791",
+      "name": "FinFlow Simulated Bank",
+      "userId": null
+     },
+     "to": {
+      "walletId": "6b0ee051932af4c612e197b1",
+      "name": "Aarav Sharma",
+      "userId": "6b0ee051932af4c612e197b0"
+     },
+     "description": "Opening balance (simulated)",
+     "failureCode": null,
+     "failureReason": null,
+     "relatedTransactionId": null,
+     "refundTransactionId": null,
+     "refundedAt": null,
+     "createdAt": "2026-12-01T14:57:21.545Z",
+     "completedAt": "2026-12-01T14:57:21.551Z",
+     "failedAt": null
+    }
+   ],
+   "pagination": {
+    "page": 1,
+    "limit": 20,
+    "total": 10,
+    "totalPages": 1
+   }
+  },
+  "/admin/ledger": {
+   "items": [
+    {
+     "id": "6b0ee09344a867474237a015",
+     "transactionId": "6b0ee09344a867474237a013",
+     "transactionReference": "FF-20261201-XM5YKGMQ",
+     "transactionType": "TRANSFER",
+     "walletId": "6b0ee051932af4c612e197be",
+     "direction": "CREDIT",
+     "amount": 777,
+     "amountFormatted": "₹7.77",
+     "currency": "INR",
+     "balanceAfter": 1233277,
+     "balanceAfterFormatted": "₹12,332.77",
+     "sequence": 4,
+     "description": "ws check",
+     "createdAt": "2026-12-01T14:58:27.682Z"
+    },
+    {
+     "id": "6b0ee09344a867474237a014",
+     "transactionId": "6b0ee09344a867474237a013",
+     "transactionReference": "FF-20261201-XM5YKGMQ",
+     "transactionType": "TRANSFER",
+     "walletId": "6b0ee051932af4c612e197cb",
+     "direction": "DEBIT",
+     "amount": 777,
+     "amountFormatted": "₹7.77",
+     "currency": "INR",
+     "balanceAfter": 681623,
+     "balanceAfterFormatted": "₹6,816.23",
+     "sequence": 5,
+     "description": "ws check",
+     "createdAt": "2026-12-01T14:58:27.682Z"
+    },
+    {
+     "id": "6b0ee06844a8674742379ffe",
+     "transactionId": "6b0ee06844a8674742379ffc",
+     "transactionReference": "FF-20261201-XV05DC00",
+     "transactionType": "TRANSFER",
+     "walletId": "6b0ee06844a8674742379fe9",
+     "direction": "CREDIT",
+     "amount": 123456,
+     "amountFormatted": "₹1,234.56",
+     "currency": "INR",
+     "balanceAfter": 123456,
+     "balanceAfterFormatted": "₹1,234.56",
+     "sequence": 1,
+     "description": "smoke",
+     "createdAt": "2026-12-01T14:57:44.500Z"
+    },
+    {
+     "id": "6b0ee06844a8674742379ffd",
+     "transactionId": "6b0ee06844a8674742379ffc",
+     "transactionReference": "FF-20261201-XV05DC00",
+     "transactionType": "TRANSFER",
+     "walletId": "6b0ee06844a8674742379fdf",
+     "direction": "DEBIT",
+     "amount": 123456,
+     "amountFormatted": "₹1,234.56",
+     "currency": "INR",
+     "balanceAfter": 376544,
+     "balanceAfterFormatted": "₹3,765.44",
+     "sequence": 2,
+     "description": "smoke",
+     "createdAt": "2026-12-01T14:57:44.500Z"
+    },
+    {
+     "id": "6b0ee06844a8674742379ff5",
+     "transactionId": "6b0ee06844a8674742379ff3",
+     "transactionReference": "FF-20261201-0JF7VBQS",
+     "transactionType": "DEPOSIT_SIMULATION",
+     "walletId": "6b0ee06844a8674742379fdf",
+     "direction": "CREDIT",
+     "amount": 500000,
+     "amountFormatted": "₹5,000.00",
+     "currency": "INR",
+     "balanceAfter": 500000,
+     "balanceAfterFormatted": "₹5,000.00",
+     "sequence": 1,
+     "description": "Simulated deposit",
+     "createdAt": "2026-12-01T14:57:44.468Z"
+    },
+    {
+     "id": "6b0ee06844a8674742379ff4",
+     "transactionId": "6b0ee06844a8674742379ff3",
+     "transactionReference": "FF-20261201-0JF7VBQS",
+     "transactionType": "DEPOSIT_SIMULATION",
+     "walletId": "6b0ee0511097368f80cc1791",
+     "direction": "DEBIT",
+     "amount": 500000,
+     "amountFormatted": "₹5,000.00",
+     "currency": "INR",
+     "balanceAfter": -4800000,
+     "balanceAfterFormatted": "-₹48,000.00",
+     "sequence": 4,
+     "description": "Simulated deposit",
+     "createdAt": "2026-12-01T14:57:44.468Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197ec",
+     "transactionId": "6b0ee051932af4c612e197ea",
+     "transactionReference": "FF-20261201-HSSETYPK",
+     "transactionType": "TRANSFER",
+     "walletId": "6b0ee051932af4c612e197cb",
+     "direction": "CREDIT",
+     "amount": 99900,
+     "amountFormatted": "₹999.00",
+     "currency": "INR",
+     "balanceAfter": 682400,
+     "balanceAfterFormatted": "₹6,824.00",
+     "sequence": 4,
+     "description": "Concert",
+     "createdAt": "2026-12-01T14:57:21.984Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197eb",
+     "transactionId": "6b0ee051932af4c612e197ea",
+     "transactionReference": "FF-20261201-HSSETYPK",
+     "transactionType": "TRANSFER",
+     "walletId": "6b0ee051932af4c612e197b1",
+     "direction": "DEBIT",
+     "amount": 99900,
+     "amountFormatted": "₹999.00",
+     "currency": "INR",
+     "balanceAfter": 2385100,
+     "balanceAfterFormatted": "₹23,851.00",
+     "sequence": 4,
+     "description": "Concert",
+     "createdAt": "2026-12-01T14:57:21.984Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197e6",
+     "transactionId": "6b0ee051932af4c612e197e4",
+     "transactionReference": "FF-20261201-2G5K2RM4",
+     "transactionType": "TRANSFER",
+     "walletId": "6b0ee051932af4c612e197b1",
+     "direction": "CREDIT",
+     "amount": 30000,
+     "amountFormatted": "₹300.00",
+     "currency": "INR",
+     "balanceAfter": 2485000,
+     "balanceAfterFormatted": "₹24,850.00",
+     "sequence": 3,
+     "description": "Rent share",
+     "createdAt": "2026-12-01T14:57:21.974Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197e5",
+     "transactionId": "6b0ee051932af4c612e197e4",
+     "transactionReference": "FF-20261201-2G5K2RM4",
+     "transactionType": "TRANSFER",
+     "walletId": "6b0ee051932af4c612e197cb",
+     "direction": "DEBIT",
+     "amount": 30000,
+     "amountFormatted": "₹300.00",
+     "currency": "INR",
+     "balanceAfter": 582500,
+     "balanceAfterFormatted": "₹5,825.00",
+     "sequence": 3,
+     "description": "Rent share",
+     "createdAt": "2026-12-01T14:57:21.974Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197e0",
+     "transactionId": "6b0ee051932af4c612e197de",
+     "transactionReference": "FF-20261201-QEKFHAHD",
+     "transactionType": "TRANSFER",
+     "walletId": "6b0ee051932af4c612e197cb",
+     "direction": "CREDIT",
+     "amount": 12500,
+     "amountFormatted": "₹125.00",
+     "currency": "INR",
+     "balanceAfter": 612500,
+     "balanceAfterFormatted": "₹6,125.00",
+     "sequence": 2,
+     "description": "Movie tickets",
+     "createdAt": "2026-12-01T14:57:21.966Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197df",
+     "transactionId": "6b0ee051932af4c612e197de",
+     "transactionReference": "FF-20261201-QEKFHAHD",
+     "transactionType": "TRANSFER",
+     "walletId": "6b0ee051932af4c612e197be",
+     "direction": "DEBIT",
+     "amount": 12500,
+     "amountFormatted": "₹125.00",
+     "currency": "INR",
+     "balanceAfter": 1232500,
+     "balanceAfterFormatted": "₹12,325.00",
+     "sequence": 3,
+     "description": "Movie tickets",
+     "createdAt": "2026-12-01T14:57:21.966Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197da",
+     "transactionId": "6b0ee051932af4c612e197d8",
+     "transactionReference": "FF-20261201-26PJBA5F",
+     "transactionType": "TRANSFER",
+     "walletId": "6b0ee051932af4c612e197be",
+     "direction": "CREDIT",
+     "amount": 45000,
+     "amountFormatted": "₹450.00",
+     "currency": "INR",
+     "balanceAfter": 1245000,
+     "balanceAfterFormatted": "₹12,450.00",
+     "sequence": 2,
+     "description": "Dinner split",
+     "createdAt": "2026-12-01T14:57:21.957Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197d9",
+     "transactionId": "6b0ee051932af4c612e197d8",
+     "transactionReference": "FF-20261201-26PJBA5F",
+     "transactionType": "TRANSFER",
+     "walletId": "6b0ee051932af4c612e197b1",
+     "direction": "DEBIT",
+     "amount": 45000,
+     "amountFormatted": "₹450.00",
+     "currency": "INR",
+     "balanceAfter": 2455000,
+     "balanceAfterFormatted": "₹24,550.00",
+     "sequence": 2,
+     "description": "Dinner split",
+     "createdAt": "2026-12-01T14:57:21.957Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197d4",
+     "transactionId": "6b0ee051932af4c612e197d2",
+     "transactionReference": "FF-20261201-7V9EXHH6",
+     "transactionType": "DEPOSIT_SIMULATION",
+     "walletId": "6b0ee051932af4c612e197cb",
+     "direction": "CREDIT",
+     "amount": 600000,
+     "amountFormatted": "₹6,000.00",
+     "currency": "INR",
+     "balanceAfter": 600000,
+     "balanceAfterFormatted": "₹6,000.00",
+     "sequence": 1,
+     "description": "Opening balance (simulated)",
+     "createdAt": "2026-12-01T14:57:21.947Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197d3",
+     "transactionId": "6b0ee051932af4c612e197d2",
+     "transactionReference": "FF-20261201-7V9EXHH6",
+     "transactionType": "DEPOSIT_SIMULATION",
+     "walletId": "6b0ee0511097368f80cc1791",
+     "direction": "DEBIT",
+     "amount": 600000,
+     "amountFormatted": "₹6,000.00",
+     "currency": "INR",
+     "balanceAfter": -4300000,
+     "balanceAfterFormatted": "-₹43,000.00",
+     "sequence": 3,
+     "description": "Opening balance (simulated)",
+     "createdAt": "2026-12-01T14:57:21.947Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197c7",
+     "transactionId": "6b0ee051932af4c612e197c5",
+     "transactionReference": "FF-20261201-MMQKA7FG",
+     "transactionType": "DEPOSIT_SIMULATION",
+     "walletId": "6b0ee051932af4c612e197be",
+     "direction": "CREDIT",
+     "amount": 1200000,
+     "amountFormatted": "₹12,000.00",
+     "currency": "INR",
+     "balanceAfter": 1200000,
+     "balanceAfterFormatted": "₹12,000.00",
+     "sequence": 1,
+     "description": "Opening balance (simulated)",
+     "createdAt": "2026-12-01T14:57:21.750Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197c6",
+     "transactionId": "6b0ee051932af4c612e197c5",
+     "transactionReference": "FF-20261201-MMQKA7FG",
+     "transactionType": "DEPOSIT_SIMULATION",
+     "walletId": "6b0ee0511097368f80cc1791",
+     "direction": "DEBIT",
+     "amount": 1200000,
+     "amountFormatted": "₹12,000.00",
+     "currency": "INR",
+     "balanceAfter": -3700000,
+     "balanceAfterFormatted": "-₹37,000.00",
+     "sequence": 2,
+     "description": "Opening balance (simulated)",
+     "createdAt": "2026-12-01T14:57:21.750Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197ba",
+     "transactionId": "6b0ee051932af4c612e197b8",
+     "transactionReference": "FF-20261201-GHQ8Z2NK",
+     "transactionType": "DEPOSIT_SIMULATION",
+     "walletId": "6b0ee051932af4c612e197b1",
+     "direction": "CREDIT",
+     "amount": 2500000,
+     "amountFormatted": "₹25,000.00",
+     "currency": "INR",
+     "balanceAfter": 2500000,
+     "balanceAfterFormatted": "₹25,000.00",
+     "sequence": 1,
+     "description": "Opening balance (simulated)",
+     "createdAt": "2026-12-01T14:57:21.552Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197b9",
+     "transactionId": "6b0ee051932af4c612e197b8",
+     "transactionReference": "FF-20261201-GHQ8Z2NK",
+     "transactionType": "DEPOSIT_SIMULATION",
+     "walletId": "6b0ee0511097368f80cc1791",
+     "direction": "DEBIT",
+     "amount": 2500000,
+     "amountFormatted": "₹25,000.00",
+     "currency": "INR",
+     "balanceAfter": -2500000,
+     "balanceAfterFormatted": "-₹25,000.00",
+     "sequence": 1,
+     "description": "Opening balance (simulated)",
+     "createdAt": "2026-12-01T14:57:21.552Z"
+    }
+   ],
+   "pagination": {
+    "page": 1,
+    "limit": 20,
+    "total": 20,
+    "totalPages": 1
+   }
+  },
+  "/admin/suspicious-activity": {
+   "items": [],
+   "pagination": {
+    "page": 1,
+    "limit": 20,
+    "total": 0,
+    "totalPages": 1
+   }
+  },
+  "/admin/audit-logs": {
+   "items": [
+    {
+     "id": "6b0ee24f807ad7354f85bb67",
+     "actorId": "6b0ee051932af4c612e197a9",
+     "actorName": "FinFlow Administrator",
+     "actorRole": "ADMIN",
+     "action": "LOGIN_SUCCESS",
+     "targetType": "session",
+     "targetId": "6b0ee24f807ad7354f85bb65",
+     "outcome": "SUCCESS",
+     "ip": "::ffff:192.168.65.1",
+     "userAgent": "node",
+     "requestId": "3badb9ac-2946-476e-a487-b1f5976a4673",
+     "metadata": {},
+     "createdAt": "2026-12-01T15:05:51.212Z"
+    },
+    {
+     "id": "6b0ee24e807ad7354f85bb64",
+     "actorId": "6b0ee051932af4c612e197b0",
+     "actorName": "Aarav Sharma",
+     "actorRole": "USER",
+     "action": "LOGIN_SUCCESS",
+     "targetType": "session",
+     "targetId": "6b0ee24e807ad7354f85bb62",
+     "outcome": "SUCCESS",
+     "ip": "::ffff:192.168.65.1",
+     "userAgent": "node",
+     "requestId": "fba04723-bf9e-4767-bdb8-80dc0c5a87ce",
+     "metadata": {},
+     "createdAt": "2026-12-01T15:05:50.978Z"
+    },
+    {
+     "id": "6b0ee09344a867474237a017",
+     "actorId": "6b0ee051932af4c612e197ca",
+     "actorName": "Kabir Singh",
+     "actorRole": "USER",
+     "action": "TRANSFER_COMPLETED",
+     "targetType": "transaction",
+     "targetId": "6b0ee09344a867474237a013",
+     "outcome": "SUCCESS",
+     "ip": "192.168.65.1",
+     "userAgent": "node",
+     "requestId": "c464d608cda396458660a84de6f84031",
+     "metadata": {
+      "reference": "FF-20261201-XM5YKGMQ",
+      "type": "TRANSFER",
+      "amount": 777,
+      "currency": "INR",
+      "fromWalletId": "6b0ee051932af4c612e197cb",
+      "toWalletId": "6b0ee051932af4c612e197be",
+      "simulated": false
+     },
+     "createdAt": "2026-12-01T14:58:27.683Z"
+    },
+    {
+     "id": "6b0ee09344a867474237a011",
+     "actorId": "6b0ee051932af4c612e197bd",
+     "actorName": "Diya Patel",
+     "actorRole": "USER",
+     "action": "LOGIN_SUCCESS",
+     "targetType": "session",
+     "targetId": "6b0ee09344a867474237a00f",
+     "outcome": "SUCCESS",
+     "ip": "192.168.65.1",
+     "userAgent": "node",
+     "requestId": "3a9103a98f62c47e1a90deb5e9400904",
+     "metadata": {},
+     "createdAt": "2026-12-01T14:58:27.620Z"
+    },
+    {
+     "id": "6b0ee09344a867474237a00e",
+     "actorId": "6b0ee051932af4c612e197ca",
+     "actorName": "Kabir Singh",
+     "actorRole": "USER",
+     "action": "LOGIN_SUCCESS",
+     "targetType": "session",
+     "targetId": "6b0ee09344a867474237a00c",
+     "outcome": "SUCCESS",
+     "ip": "192.168.65.1",
+     "userAgent": "node",
+     "requestId": "491c728ae3689fb3052b75003a15aceb",
+     "metadata": {},
+     "createdAt": "2026-12-01T14:58:27.414Z"
+    },
+    {
+     "id": "6b0ee07644a867474237a00b",
+     "actorId": "6b0ee051932af4c612e197a9",
+     "actorName": "FinFlow Administrator",
+     "actorRole": "ADMIN",
+     "action": "RECONCILIATION_RUN",
+     "targetType": "system",
+     "targetId": null,
+     "outcome": "SUCCESS",
+     "ip": "192.168.65.1",
+     "userAgent": "curl/8.7.1",
+     "requestId": "67c53a939f513ddcda00262ed8e0e36a",
+     "metadata": {
+      "reportId": "6b0ee07644a867474237a00a",
+      "discrepancyCount": 0,
+      "trigger": "MANUAL"
+     },
+     "createdAt": "2026-12-01T14:57:58.756Z"
+    },
+    {
+     "id": "6b0ee07644a867474237a009",
+     "actorId": "6b0ee051932af4c612e197a9",
+     "actorName": "FinFlow Administrator",
+     "actorRole": "ADMIN",
+     "action": "LOGIN_SUCCESS",
+     "targetType": "session",
+     "targetId": "6b0ee07644a867474237a007",
+     "outcome": "SUCCESS",
+     "ip": "192.168.65.1",
+     "userAgent": "curl/8.7.1",
+     "requestId": "c3dd61f0e817d1683e74abc273f05732",
+     "metadata": {},
+     "createdAt": "2026-12-01T14:57:58.439Z"
+    },
+    {
+     "id": "6b0ee06844a867474237a000",
+     "actorId": "6b0ee06844a8674742379fde",
+     "actorName": "Smoke Sender",
+     "actorRole": "USER",
+     "action": "TRANSFER_COMPLETED",
+     "targetType": "transaction",
+     "targetId": "6b0ee06844a8674742379ffc",
+     "outcome": "SUCCESS",
+     "ip": "192.168.65.1",
+     "userAgent": "curl/8.7.1",
+     "requestId": "694a5d2132e07da00fac83fb3352362c",
+     "metadata": {
+      "reference": "FF-20261201-XV05DC00",
+      "type": "TRANSFER",
+      "amount": 123456,
+      "currency": "INR",
+      "fromWalletId": "6b0ee06844a8674742379fdf",
+      "toWalletId": "6b0ee06844a8674742379fe9",
+      "simulated": false
+     },
+     "createdAt": "2026-12-01T14:57:44.501Z"
+    },
+    {
+     "id": "6b0ee06844a8674742379ff7",
+     "actorId": "6b0ee06844a8674742379fde",
+     "actorName": "Smoke Sender",
+     "actorRole": "USER",
+     "action": "DEPOSIT_SIMULATED",
+     "targetType": "transaction",
+     "targetId": "6b0ee06844a8674742379ff3",
+     "outcome": "SUCCESS",
+     "ip": "192.168.65.1",
+     "userAgent": "curl/8.7.1",
+     "requestId": "d42a04ead660f9b703660315bc0fa669",
+     "metadata": {
+      "reference": "FF-20261201-0JF7VBQS",
+      "type": "DEPOSIT_SIMULATION",
+      "amount": 500000,
+      "currency": "INR",
+      "fromWalletId": "6b0ee0511097368f80cc1791",
+      "toWalletId": "6b0ee06844a8674742379fdf",
+      "simulated": true
+     },
+     "createdAt": "2026-12-01T14:57:44.470Z"
+    },
+    {
+     "id": "6b0ee06844a8674742379fec",
+     "actorId": "6b0ee06844a8674742379fe8",
+     "actorName": "Smoke Receiver",
+     "actorRole": "USER",
+     "action": "USER_REGISTERED",
+     "targetType": "user",
+     "targetId": "6b0ee06844a8674742379fe8",
+     "outcome": "SUCCESS",
+     "ip": "192.168.65.1",
+     "userAgent": "curl/8.7.1",
+     "requestId": "adb66ef58c344c5741b5999ed72b7fac",
+     "metadata": {
+      "walletId": "6b0ee06844a8674742379fe9",
+      "currency": "INR"
+     },
+     "createdAt": "2026-12-01T14:57:44.264Z"
+    },
+    {
+     "id": "6b0ee06844a8674742379fe2",
+     "actorId": "6b0ee06844a8674742379fde",
+     "actorName": "Smoke Sender",
+     "actorRole": "USER",
+     "action": "USER_REGISTERED",
+     "targetType": "user",
+     "targetId": "6b0ee06844a8674742379fde",
+     "outcome": "SUCCESS",
+     "ip": "192.168.65.1",
+     "userAgent": "curl/8.7.1",
+     "requestId": "be726fd166757ea5b275bcbe13d66d3d",
+     "metadata": {
+      "walletId": "6b0ee06844a8674742379fdf",
+      "currency": "INR"
+     },
+     "createdAt": "2026-12-01T14:57:44.050Z"
+    },
+    {
+     "id": "6b0ee05544a8674742379fdd",
+     "actorId": null,
+     "actorName": null,
+     "actorRole": "SYSTEM",
+     "action": "RECONCILIATION_RUN",
+     "targetType": "system",
+     "targetId": null,
+     "outcome": "SUCCESS",
+     "ip": null,
+     "userAgent": null,
+     "requestId": "d1270171-dccb-40ac-9cac-eadb6b7dfa7c",
+     "metadata": {
+      "reportId": "6b0ee05544a8674742379fdc",
+      "discrepancyCount": 0,
+      "trigger": "SCHEDULED"
+     },
+     "createdAt": "2026-12-01T14:57:25.102Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197ee",
+     "actorId": "6b0ee051932af4c612e197b0",
+     "actorName": "Aarav Sharma",
+     "actorRole": "USER",
+     "action": "TRANSFER_COMPLETED",
+     "targetType": "transaction",
+     "targetId": "6b0ee051932af4c612e197ea",
+     "outcome": "SUCCESS",
+     "ip": null,
+     "userAgent": null,
+     "requestId": null,
+     "metadata": {
+      "reference": "FF-20261201-HSSETYPK",
+      "type": "TRANSFER",
+      "amount": 99900,
+      "currency": "INR",
+      "fromWalletId": "6b0ee051932af4c612e197b1",
+      "toWalletId": "6b0ee051932af4c612e197cb",
+      "simulated": false
+     },
+     "createdAt": "2026-12-01T14:57:21.985Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197e8",
+     "actorId": "6b0ee051932af4c612e197ca",
+     "actorName": "Kabir Singh",
+     "actorRole": "USER",
+     "action": "TRANSFER_COMPLETED",
+     "targetType": "transaction",
+     "targetId": "6b0ee051932af4c612e197e4",
+     "outcome": "SUCCESS",
+     "ip": null,
+     "userAgent": null,
+     "requestId": null,
+     "metadata": {
+      "reference": "FF-20261201-2G5K2RM4",
+      "type": "TRANSFER",
+      "amount": 30000,
+      "currency": "INR",
+      "fromWalletId": "6b0ee051932af4c612e197cb",
+      "toWalletId": "6b0ee051932af4c612e197b1",
+      "simulated": false
+     },
+     "createdAt": "2026-12-01T14:57:21.975Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197e2",
+     "actorId": "6b0ee051932af4c612e197bd",
+     "actorName": "Diya Patel",
+     "actorRole": "USER",
+     "action": "TRANSFER_COMPLETED",
+     "targetType": "transaction",
+     "targetId": "6b0ee051932af4c612e197de",
+     "outcome": "SUCCESS",
+     "ip": null,
+     "userAgent": null,
+     "requestId": null,
+     "metadata": {
+      "reference": "FF-20261201-QEKFHAHD",
+      "type": "TRANSFER",
+      "amount": 12500,
+      "currency": "INR",
+      "fromWalletId": "6b0ee051932af4c612e197be",
+      "toWalletId": "6b0ee051932af4c612e197cb",
+      "simulated": false
+     },
+     "createdAt": "2026-12-01T14:57:21.967Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197dc",
+     "actorId": "6b0ee051932af4c612e197b0",
+     "actorName": "Aarav Sharma",
+     "actorRole": "USER",
+     "action": "TRANSFER_COMPLETED",
+     "targetType": "transaction",
+     "targetId": "6b0ee051932af4c612e197d8",
+     "outcome": "SUCCESS",
+     "ip": null,
+     "userAgent": null,
+     "requestId": null,
+     "metadata": {
+      "reference": "FF-20261201-26PJBA5F",
+      "type": "TRANSFER",
+      "amount": 45000,
+      "currency": "INR",
+      "fromWalletId": "6b0ee051932af4c612e197b1",
+      "toWalletId": "6b0ee051932af4c612e197be",
+      "simulated": false
+     },
+     "createdAt": "2026-12-01T14:57:21.958Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197d6",
+     "actorId": "6b0ee051932af4c612e197a9",
+     "actorName": "FinFlow Administrator",
+     "actorRole": "ADMIN",
+     "action": "DEPOSIT_SIMULATED",
+     "targetType": "transaction",
+     "targetId": "6b0ee051932af4c612e197d2",
+     "outcome": "SUCCESS",
+     "ip": null,
+     "userAgent": null,
+     "requestId": null,
+     "metadata": {
+      "reference": "FF-20261201-7V9EXHH6",
+      "type": "DEPOSIT_SIMULATION",
+      "amount": 600000,
+      "currency": "INR",
+      "fromWalletId": "6b0ee0511097368f80cc1791",
+      "toWalletId": "6b0ee051932af4c612e197cb",
+      "simulated": true
+     },
+     "createdAt": "2026-12-01T14:57:21.947Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197ce",
+     "actorId": "6b0ee051932af4c612e197ca",
+     "actorName": "Kabir Singh",
+     "actorRole": "USER",
+     "action": "USER_REGISTERED",
+     "targetType": "user",
+     "targetId": "6b0ee051932af4c612e197ca",
+     "outcome": "SUCCESS",
+     "ip": null,
+     "userAgent": null,
+     "requestId": null,
+     "metadata": {
+      "walletId": "6b0ee051932af4c612e197cb",
+      "currency": "INR"
+     },
+     "createdAt": "2026-12-01T14:57:21.938Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197c9",
+     "actorId": "6b0ee051932af4c612e197a9",
+     "actorName": "FinFlow Administrator",
+     "actorRole": "ADMIN",
+     "action": "DEPOSIT_SIMULATED",
+     "targetType": "transaction",
+     "targetId": "6b0ee051932af4c612e197c5",
+     "outcome": "SUCCESS",
+     "ip": null,
+     "userAgent": null,
+     "requestId": null,
+     "metadata": {
+      "reference": "FF-20261201-MMQKA7FG",
+      "type": "DEPOSIT_SIMULATION",
+      "amount": 1200000,
+      "currency": "INR",
+      "fromWalletId": "6b0ee0511097368f80cc1791",
+      "toWalletId": "6b0ee051932af4c612e197be",
+      "simulated": true
+     },
+     "createdAt": "2026-12-01T14:57:21.750Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197c1",
+     "actorId": "6b0ee051932af4c612e197bd",
+     "actorName": "Diya Patel",
+     "actorRole": "USER",
+     "action": "USER_REGISTERED",
+     "targetType": "user",
+     "targetId": "6b0ee051932af4c612e197bd",
+     "outcome": "SUCCESS",
+     "ip": null,
+     "userAgent": null,
+     "requestId": null,
+     "metadata": {
+      "walletId": "6b0ee051932af4c612e197be",
+      "currency": "INR"
+     },
+     "createdAt": "2026-12-01T14:57:21.741Z"
+    }
+   ],
+   "pagination": {
+    "page": 1,
+    "limit": 20,
+    "total": 23,
+    "totalPages": 2
+   }
+  },
+  "/admin/outbox": {
+   "items": [
+    {
+     "id": "6b0ee09344a867474237a016",
+     "eventId": "f0d6e75a-6630-4db2-8c7b-80b42d608f10",
+     "eventType": "TRANSFER_COMPLETED",
+     "topic": "finflow.transfer.completed",
+     "status": "PUBLISHED",
+     "attempts": 0,
+     "lastError": null,
+     "availableAt": "2026-12-01T14:58:27.683Z",
+     "publishedAt": "2026-12-01T14:58:27.708Z",
+     "createdAt": "2026-12-01T14:58:27.683Z"
+    },
+    {
+     "id": "6b0ee06844a8674742379fff",
+     "eventId": "c3d430b3-958f-4d94-8c48-2906b0dd0e6e",
+     "eventType": "TRANSFER_COMPLETED",
+     "topic": "finflow.transfer.completed",
+     "status": "PUBLISHED",
+     "attempts": 0,
+     "lastError": null,
+     "availableAt": "2026-12-01T14:57:44.500Z",
+     "publishedAt": "2026-12-01T14:57:44.510Z",
+     "createdAt": "2026-12-01T14:57:44.500Z"
+    },
+    {
+     "id": "6b0ee06844a8674742379ff6",
+     "eventId": "bfb78386-89ca-4ba4-aeb5-6346165c61c2",
+     "eventType": "DEPOSIT_COMPLETED",
+     "topic": "finflow.deposit.completed",
+     "status": "PUBLISHED",
+     "attempts": 0,
+     "lastError": null,
+     "availableAt": "2026-12-01T14:57:44.469Z",
+     "publishedAt": "2026-12-01T14:57:44.478Z",
+     "createdAt": "2026-12-01T14:57:44.469Z"
+    },
+    {
+     "id": "6b0ee06844a8674742379feb",
+     "eventId": "9e977cb5-89db-431b-8101-59d917a061e0",
+     "eventType": "WALLET_CREATED",
+     "topic": "finflow.wallet.created",
+     "status": "PUBLISHED",
+     "attempts": 0,
+     "lastError": null,
+     "availableAt": "2026-12-01T14:57:44.263Z",
+     "publishedAt": "2026-12-01T14:57:44.271Z",
+     "createdAt": "2026-12-01T14:57:44.264Z"
+    },
+    {
+     "id": "6b0ee06844a8674742379fea",
+     "eventId": "85f516af-61b5-45e0-988c-aee09ca9c0c7",
+     "eventType": "USER_REGISTERED",
+     "topic": "finflow.user.registered",
+     "status": "PUBLISHED",
+     "attempts": 0,
+     "lastError": null,
+     "availableAt": "2026-12-01T14:57:44.263Z",
+     "publishedAt": "2026-12-01T14:57:44.271Z",
+     "createdAt": "2026-12-01T14:57:44.263Z"
+    },
+    {
+     "id": "6b0ee06844a8674742379fe1",
+     "eventId": "467849de-3a14-4b2b-b86b-9350ef131f56",
+     "eventType": "WALLET_CREATED",
+     "topic": "finflow.wallet.created",
+     "status": "PUBLISHED",
+     "attempts": 0,
+     "lastError": null,
+     "availableAt": "2026-12-01T14:57:44.049Z",
+     "publishedAt": "2026-12-01T14:57:44.065Z",
+     "createdAt": "2026-12-01T14:57:44.049Z"
+    },
+    {
+     "id": "6b0ee06844a8674742379fe0",
+     "eventId": "e70feada-8327-4039-b865-04a837587b81",
+     "eventType": "USER_REGISTERED",
+     "topic": "finflow.user.registered",
+     "status": "PUBLISHED",
+     "attempts": 0,
+     "lastError": null,
+     "availableAt": "2026-12-01T14:57:44.049Z",
+     "publishedAt": "2026-12-01T14:57:44.065Z",
+     "createdAt": "2026-12-01T14:57:44.049Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197ed",
+     "eventId": "52079ddf-988d-456e-8854-8120d8ab53b2",
+     "eventType": "TRANSFER_COMPLETED",
+     "topic": "finflow.transfer.completed",
+     "status": "PUBLISHED",
+     "attempts": 0,
+     "lastError": null,
+     "availableAt": "2026-12-01T14:57:21.984Z",
+     "publishedAt": "2026-12-01T14:57:23.442Z",
+     "createdAt": "2026-12-01T14:57:21.984Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197e7",
+     "eventId": "cf44656e-5283-4cbc-8296-ec1f3f12d5ea",
+     "eventType": "TRANSFER_COMPLETED",
+     "topic": "finflow.transfer.completed",
+     "status": "PUBLISHED",
+     "attempts": 0,
+     "lastError": null,
+     "availableAt": "2026-12-01T14:57:21.974Z",
+     "publishedAt": "2026-12-01T14:57:23.442Z",
+     "createdAt": "2026-12-01T14:57:21.974Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197e1",
+     "eventId": "d19f2db7-919b-4ff6-9327-18d2a9489afd",
+     "eventType": "TRANSFER_COMPLETED",
+     "topic": "finflow.transfer.completed",
+     "status": "PUBLISHED",
+     "attempts": 0,
+     "lastError": null,
+     "availableAt": "2026-12-01T14:57:21.966Z",
+     "publishedAt": "2026-12-01T14:57:23.442Z",
+     "createdAt": "2026-12-01T14:57:21.966Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197db",
+     "eventId": "2dbb5e4c-b391-4a8f-8c7e-4080193aa4a6",
+     "eventType": "TRANSFER_COMPLETED",
+     "topic": "finflow.transfer.completed",
+     "status": "PUBLISHED",
+     "attempts": 0,
+     "lastError": null,
+     "availableAt": "2026-12-01T14:57:21.957Z",
+     "publishedAt": "2026-12-01T14:57:23.442Z",
+     "createdAt": "2026-12-01T14:57:21.957Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197d5",
+     "eventId": "250f07b3-2809-49f1-8ab7-b40b2ad8173a",
+     "eventType": "DEPOSIT_COMPLETED",
+     "topic": "finflow.deposit.completed",
+     "status": "PUBLISHED",
+     "attempts": 0,
+     "lastError": null,
+     "availableAt": "2026-12-01T14:57:21.947Z",
+     "publishedAt": "2026-12-01T14:57:23.442Z",
+     "createdAt": "2026-12-01T14:57:21.947Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197cc",
+     "eventId": "4b57ec38-b543-448a-86d5-da287bc853e8",
+     "eventType": "USER_REGISTERED",
+     "topic": "finflow.user.registered",
+     "status": "PUBLISHED",
+     "attempts": 0,
+     "lastError": null,
+     "availableAt": "2026-12-01T14:57:21.937Z",
+     "publishedAt": "2026-12-01T14:57:23.442Z",
+     "createdAt": "2026-12-01T14:57:21.937Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197cd",
+     "eventId": "c9fa40c8-d00a-4581-80a6-a682781b6d26",
+     "eventType": "WALLET_CREATED",
+     "topic": "finflow.wallet.created",
+     "status": "PUBLISHED",
+     "attempts": 0,
+     "lastError": null,
+     "availableAt": "2026-12-01T14:57:21.937Z",
+     "publishedAt": "2026-12-01T14:57:23.442Z",
+     "createdAt": "2026-12-01T14:57:21.937Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197c8",
+     "eventId": "2f8f1a46-0ebc-4fbe-b93f-caca5cdb52b1",
+     "eventType": "DEPOSIT_COMPLETED",
+     "topic": "finflow.deposit.completed",
+     "status": "PUBLISHED",
+     "attempts": 0,
+     "lastError": null,
+     "availableAt": "2026-12-01T14:57:21.750Z",
+     "publishedAt": "2026-12-01T14:57:23.442Z",
+     "createdAt": "2026-12-01T14:57:21.750Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197bf",
+     "eventId": "d1323896-226c-41a2-980b-7b69470eb808",
+     "eventType": "USER_REGISTERED",
+     "topic": "finflow.user.registered",
+     "status": "PUBLISHED",
+     "attempts": 0,
+     "lastError": null,
+     "availableAt": "2026-12-01T14:57:21.740Z",
+     "publishedAt": "2026-12-01T14:57:23.442Z",
+     "createdAt": "2026-12-01T14:57:21.740Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197c0",
+     "eventId": "fa9b2705-2881-4d61-9ca1-9bd62f3cefb2",
+     "eventType": "WALLET_CREATED",
+     "topic": "finflow.wallet.created",
+     "status": "PUBLISHED",
+     "attempts": 0,
+     "lastError": null,
+     "availableAt": "2026-12-01T14:57:21.740Z",
+     "publishedAt": "2026-12-01T14:57:23.442Z",
+     "createdAt": "2026-12-01T14:57:21.740Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197bb",
+     "eventId": "d056474e-9ff4-4671-bdfb-e9b444bb8637",
+     "eventType": "DEPOSIT_COMPLETED",
+     "topic": "finflow.deposit.completed",
+     "status": "PUBLISHED",
+     "attempts": 0,
+     "lastError": null,
+     "availableAt": "2026-12-01T14:57:21.552Z",
+     "publishedAt": "2026-12-01T14:57:23.442Z",
+     "createdAt": "2026-12-01T14:57:21.552Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197b3",
+     "eventId": "503e3a49-bc7b-44d6-9625-32b6121f698e",
+     "eventType": "WALLET_CREATED",
+     "topic": "finflow.wallet.created",
+     "status": "PUBLISHED",
+     "attempts": 0,
+     "lastError": null,
+     "availableAt": "2026-12-01T14:57:21.535Z",
+     "publishedAt": "2026-12-01T14:57:23.442Z",
+     "createdAt": "2026-12-01T14:57:21.535Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197b2",
+     "eventId": "26270ef0-84ef-442d-9fd6-900311ed8c9b",
+     "eventType": "USER_REGISTERED",
+     "topic": "finflow.user.registered",
+     "status": "PUBLISHED",
+     "attempts": 0,
+     "lastError": null,
+     "availableAt": "2026-12-01T14:57:21.535Z",
+     "publishedAt": "2026-12-01T14:57:23.442Z",
+     "createdAt": "2026-12-01T14:57:21.535Z"
+    }
+   ],
+   "pagination": {
+    "page": 1,
+    "limit": 20,
+    "total": 22,
+    "totalPages": 2
+   }
+  },
+  "/admin/reconciliation": {
+   "items": [
+    {
+     "id": "6b0ee07644a867474237a00a",
+     "scope": "FULL",
+     "walletId": null,
+     "trigger": "MANUAL",
+     "triggeredBy": "6b0ee051932af4c612e197a9",
+     "status": "COMPLETED",
+     "healthy": true,
+     "startedAt": "2026-12-01T14:57:58.733Z",
+     "completedAt": "2026-12-01T14:57:58.750Z",
+     "durationMs": 17,
+     "summary": {
+      "walletsChecked": 8,
+      "transactionsChecked": 9,
+      "ledgerEntriesChecked": 18,
+      "totalDebits": 5110856,
+      "totalCredits": 5110856,
+      "netByCurrency": {
+       "INR": 0,
+       "USD": 0
+      },
+      "discrepancyCount": 0,
+      "byType": {}
+     },
+     "error": null
+    },
+    {
+     "id": "6b0ee05544a8674742379fdc",
+     "scope": "FULL",
+     "walletId": null,
+     "trigger": "SCHEDULED",
+     "triggeredBy": null,
+     "status": "COMPLETED",
+     "healthy": true,
+     "startedAt": "2026-12-01T14:57:25.076Z",
+     "completedAt": "2026-12-01T14:57:25.098Z",
+     "durationMs": 22,
+     "summary": {
+      "walletsChecked": 6,
+      "transactionsChecked": 7,
+      "ledgerEntriesChecked": 14,
+      "totalDebits": 4487400,
+      "totalCredits": 4487400,
+      "netByCurrency": {
+       "INR": 0,
+       "USD": 0
+      },
+      "discrepancyCount": 0,
+      "byType": {}
+     },
+     "error": null
+    }
+   ],
+   "pagination": {
+    "page": 1,
+    "limit": 20,
+    "total": 2,
+    "totalPages": 1
+   }
+  },
+  "/admin/users/6b0ee051932af4c612e197b0": {
+   "user": {
+    "id": "6b0ee051932af4c612e197b0",
+    "fullName": "Aarav Sharma",
+    "email": "aarav@finflow.local",
+    "role": "USER",
+    "status": "ACTIVE",
+    "createdAt": "2026-12-01T14:57:21.533Z",
+    "lastLoginAt": "2026-12-01T15:05:50.959Z",
+    "passwordChangedAt": null,
+    "statusReason": null,
+    "failedLoginAttempts": 0,
+    "lockedUntil": null,
+    "limitsOverride": null,
+    "updatedAt": "2026-12-01T15:05:50.959Z"
+   },
+   "wallet": {
+    "id": "6b0ee051932af4c612e197b1",
+    "userId": "6b0ee051932af4c612e197b0",
+    "type": "USER",
+    "currency": "INR",
+    "balance": 2385100,
+    "balanceFormatted": "₹23,851.00",
+    "status": "ACTIVE",
+    "version": 4,
+    "frozenReason": null,
+    "frozenAt": null,
+    "createdAt": "2026-12-01T14:57:21.534Z",
+    "updatedAt": "2026-12-01T14:57:21.982Z"
+   },
+   "activeSessions": 2,
+   "effectiveLimits": {
+    "minAmount": 100,
+    "maxAmount": 2500000,
+    "dailyAmountLimit": 5000000,
+    "dailyCountLimit": 50,
+    "newAccount": true
+   },
+   "openRiskFlags": [],
+   "recentTransactions": [
+    {
+     "id": "6b0ee051932af4c612e197ea",
+     "reference": "FF-20261201-HSSETYPK",
+     "type": "TRANSFER",
+     "status": "COMPLETED",
+     "simulated": false,
+     "amount": 99900,
+     "amountFormatted": "₹999.00",
+     "currency": "INR",
+     "direction": "DEBIT",
+     "counterparty": {
+      "walletId": "6b0ee051932af4c612e197cb",
+      "name": "Kabir Singh",
+      "userId": "6b0ee051932af4c612e197ca"
+     },
+     "from": {
+      "walletId": "6b0ee051932af4c612e197b1",
+      "name": "Aarav Sharma",
+      "userId": "6b0ee051932af4c612e197b0"
+     },
+     "to": {
+      "walletId": "6b0ee051932af4c612e197cb",
+      "name": "Kabir Singh",
+      "userId": "6b0ee051932af4c612e197ca"
+     },
+     "description": "Concert",
+     "failureCode": null,
+     "failureReason": null,
+     "relatedTransactionId": null,
+     "refundTransactionId": null,
+     "refundedAt": null,
+     "createdAt": "2026-12-01T14:57:21.980Z",
+     "completedAt": "2026-12-01T14:57:21.983Z",
+     "failedAt": null
+    },
+    {
+     "id": "6b0ee051932af4c612e197e4",
+     "reference": "FF-20261201-2G5K2RM4",
+     "type": "TRANSFER",
+     "status": "COMPLETED",
+     "simulated": false,
+     "amount": 30000,
+     "amountFormatted": "₹300.00",
+     "currency": "INR",
+     "direction": "CREDIT",
+     "counterparty": {
+      "walletId": "6b0ee051932af4c612e197cb",
+      "name": "Kabir Singh",
+      "userId": "6b0ee051932af4c612e197ca"
+     },
+     "from": {
+      "walletId": "6b0ee051932af4c612e197cb",
+      "name": "Kabir Singh",
+      "userId": "6b0ee051932af4c612e197ca"
+     },
+     "to": {
+      "walletId": "6b0ee051932af4c612e197b1",
+      "name": "Aarav Sharma",
+      "userId": "6b0ee051932af4c612e197b0"
+     },
+     "description": "Rent share",
+     "failureCode": null,
+     "failureReason": null,
+     "relatedTransactionId": null,
+     "refundTransactionId": null,
+     "refundedAt": null,
+     "createdAt": "2026-12-01T14:57:21.970Z",
+     "completedAt": "2026-12-01T14:57:21.973Z",
+     "failedAt": null
+    },
+    {
+     "id": "6b0ee051932af4c612e197d8",
+     "reference": "FF-20261201-26PJBA5F",
+     "type": "TRANSFER",
+     "status": "COMPLETED",
+     "simulated": false,
+     "amount": 45000,
+     "amountFormatted": "₹450.00",
+     "currency": "INR",
+     "direction": "DEBIT",
+     "counterparty": {
+      "walletId": "6b0ee051932af4c612e197be",
+      "name": "Diya Patel",
+      "userId": "6b0ee051932af4c612e197bd"
+     },
+     "from": {
+      "walletId": "6b0ee051932af4c612e197b1",
+      "name": "Aarav Sharma",
+      "userId": "6b0ee051932af4c612e197b0"
+     },
+     "to": {
+      "walletId": "6b0ee051932af4c612e197be",
+      "name": "Diya Patel",
+      "userId": "6b0ee051932af4c612e197bd"
+     },
+     "description": "Dinner split",
+     "failureCode": null,
+     "failureReason": null,
+     "relatedTransactionId": null,
+     "refundTransactionId": null,
+     "refundedAt": null,
+     "createdAt": "2026-12-01T14:57:21.952Z",
+     "completedAt": "2026-12-01T14:57:21.956Z",
+     "failedAt": null
+    },
+    {
+     "id": "6b0ee051932af4c612e197b8",
+     "reference": "FF-20261201-GHQ8Z2NK",
+     "type": "DEPOSIT_SIMULATION",
+     "status": "COMPLETED",
+     "simulated": true,
+     "amount": 2500000,
+     "amountFormatted": "₹25,000.00",
+     "currency": "INR",
+     "direction": "CREDIT",
+     "counterparty": {
+      "walletId": "6b0ee0511097368f80cc1791",
+      "name": "FinFlow Simulated Bank",
+      "userId": null
+     },
+     "from": {
+      "walletId": "6b0ee0511097368f80cc1791",
+      "name": "FinFlow Simulated Bank",
+      "userId": null
+     },
+     "to": {
+      "walletId": "6b0ee051932af4c612e197b1",
+      "name": "Aarav Sharma",
+      "userId": "6b0ee051932af4c612e197b0"
+     },
+     "description": "Opening balance (simulated)",
+     "failureCode": null,
+     "failureReason": null,
+     "relatedTransactionId": null,
+     "refundTransactionId": null,
+     "refundedAt": null,
+     "createdAt": "2026-12-01T14:57:21.545Z",
+     "completedAt": "2026-12-01T14:57:21.551Z",
+     "failedAt": null
+    }
+   ]
+  },
+  "/admin/transactions/6b0ee051932af4c612e197ea": {
+   "transaction": {
+    "id": "6b0ee051932af4c612e197ea",
+    "reference": "FF-20261201-HSSETYPK",
+    "type": "TRANSFER",
+    "status": "COMPLETED",
+    "simulated": false,
+    "amount": 99900,
+    "amountFormatted": "₹999.00",
+    "currency": "INR",
+    "direction": null,
+    "counterparty": null,
+    "from": {
+     "walletId": "6b0ee051932af4c612e197b1",
+     "name": "Aarav Sharma",
+     "userId": "6b0ee051932af4c612e197b0"
+    },
+    "to": {
+     "walletId": "6b0ee051932af4c612e197cb",
+     "name": "Kabir Singh",
+     "userId": "6b0ee051932af4c612e197ca"
+    },
+    "description": "Concert",
+    "failureCode": null,
+    "failureReason": null,
+    "relatedTransactionId": null,
+    "refundTransactionId": null,
+    "refundedAt": null,
+    "createdAt": "2026-12-01T14:57:21.980Z",
+    "completedAt": "2026-12-01T14:57:21.983Z",
+    "failedAt": null
+   },
+   "metadata": {},
+   "initiatedBy": {
+    "userId": "6b0ee051932af4c612e197b0",
+    "role": "USER"
+   },
+   "idempotencyKey": "seed-transfer-3",
+   "ledgerEntries": [
+    {
+     "id": "6b0ee051932af4c612e197eb",
+     "transactionId": "6b0ee051932af4c612e197ea",
+     "transactionReference": "FF-20261201-HSSETYPK",
+     "transactionType": "TRANSFER",
+     "walletId": "6b0ee051932af4c612e197b1",
+     "direction": "DEBIT",
+     "amount": 99900,
+     "amountFormatted": "₹999.00",
+     "currency": "INR",
+     "balanceAfter": 2385100,
+     "balanceAfterFormatted": "₹23,851.00",
+     "sequence": 4,
+     "description": "Concert",
+     "createdAt": "2026-12-01T14:57:21.984Z"
+    },
+    {
+     "id": "6b0ee051932af4c612e197ec",
+     "transactionId": "6b0ee051932af4c612e197ea",
+     "transactionReference": "FF-20261201-HSSETYPK",
+     "transactionType": "TRANSFER",
+     "walletId": "6b0ee051932af4c612e197cb",
+     "direction": "CREDIT",
+     "amount": 99900,
+     "amountFormatted": "₹999.00",
+     "currency": "INR",
+     "balanceAfter": 682400,
+     "balanceAfterFormatted": "₹6,824.00",
+     "sequence": 4,
+     "description": "Concert",
+     "createdAt": "2026-12-01T14:57:21.984Z"
+    }
+   ],
+   "ledgerVerification": {
+    "entries": 2,
+    "totalDebit": 99900,
+    "totalCredit": 99900,
+    "balanced": true
+   },
+   "relatedTransaction": null,
+   "refundTransaction": null,
+   "riskFlags": [],
+   "auditTrail": [
+    {
+     "id": "6b0ee051932af4c612e197ee",
+     "action": "TRANSFER_COMPLETED",
+     "actorId": "6b0ee051932af4c612e197b0",
+     "actorRole": "USER",
+     "outcome": "SUCCESS",
+     "metadata": {
+      "reference": "FF-20261201-HSSETYPK",
+      "type": "TRANSFER",
+      "amount": 99900,
+      "currency": "INR",
+      "fromWalletId": "6b0ee051932af4c612e197b1",
+      "toWalletId": "6b0ee051932af4c612e197cb",
+      "simulated": false
+     },
+     "createdAt": "2026-12-01T14:57:21.985Z"
+    }
+   ]
+  },
+  "/admin/reconciliation/reports/6b0ee07644a867474237a00a": {
+   "id": "6b0ee07644a867474237a00a",
+   "scope": "FULL",
+   "walletId": null,
+   "trigger": "MANUAL",
+   "triggeredBy": "6b0ee051932af4c612e197a9",
+   "status": "COMPLETED",
+   "healthy": true,
+   "startedAt": "2026-12-01T14:57:58.733Z",
+   "completedAt": "2026-12-01T14:57:58.750Z",
+   "durationMs": 17,
+   "summary": {
+    "walletsChecked": 8,
+    "transactionsChecked": 9,
+    "ledgerEntriesChecked": 18,
+    "totalDebits": 5110856,
+    "totalCredits": 5110856,
+    "netByCurrency": {
+     "INR": 0,
+     "USD": 0
+    },
+    "discrepancyCount": 0,
+    "byType": {}
+   },
+   "discrepancies": [],
+   "discrepanciesTruncated": false,
+   "error": null
+  }
+ }
+}

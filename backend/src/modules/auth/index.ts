@@ -1,0 +1,10 @@
+export { buildAuthRouter } from './auth.routes';
+export { authenticate, requireRole, requireAuthContext, verifyAccessContext } from './auth.middleware';
+export { authService } from './auth.service';
+export { authController } from './auth.controller';
+export { changePasswordBody } from './auth.validators';
+export { tokenService } from './token.service';
+export { SessionModel } from './session.model';
+export { sessionRepository } from './session.repository';
+export type { AuthContext, Role } from './auth.types';
+export { ADMIN_ROLES, isAdminRole } from './auth.types';

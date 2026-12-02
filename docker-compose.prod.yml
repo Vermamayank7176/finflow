@@ -1,0 +1,64 @@
+# Production overrides:
+#   docker compose -f docker-compose.yml -f docker-compose.prod.yml --env-file .env.production up -d --build
+# Requires real secrets (no defaults) and a TLS-terminating proxy/load balancer in front of the
+# frontend (secure cookies are enabled). Datastores are not published to the host.
+
+services:
+  mongo:
+    ports: !reset []
+    restart: always
+    deploy:
+      resources:
+        limits: { memory: 1g }
+
+  redis:
+    ports: !reset []
+    command: ["redis-server", "--appendonly", "yes", "--maxmemory", "256mb", "--maxmemory-policy", "allkeys-lru", "--requirepass", "${REDIS_PASSWORD:?REDIS_PASSWORD is required}"]
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli -a \"$$REDIS_PASSWORD\" --no-auth-warning ping | grep PONG"]
+    environment:
+      REDIS_PASSWORD: ${REDIS_PASSWORD}
+    restart: always
+
+  kafka:
+    ports: !reset []
+    restart: always
+    environment:
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092,PLAINTEXT_HOST://kafka:29092
+
+  backend:
+    ports: !reset []
+    environment:
+      NODE_ENV: production
+      LOG_LEVEL: info
+      JWT_ACCESS_SECRET: ${JWT_ACCESS_SECRET:?JWT_ACCESS_SECRET is required (>= 48 random chars)}
+      REDIS_URL: redis://:${REDIS_PASSWORD}@redis:6379
+      COOKIE_SECURE: "true"
+      CORS_ORIGINS: ${PUBLIC_ORIGIN:?PUBLIC_ORIGIN is required, e.g. https://finflow.example.com}
+      SIMULATION_SELF_DEPOSIT_ENABLED: "false"
+      SEED_DEMO_DATA: "false"
+      # Production bootstraps ONLY the super admin; admins are promoted by the super admin in the console.
+      SEED_SUPER_ADMIN_EMAIL: ${SEED_SUPER_ADMIN_EMAIL:?SEED_SUPER_ADMIN_EMAIL is required}
+      SEED_SUPER_ADMIN_PASSWORD: ${SEED_SUPER_ADMIN_PASSWORD:?SEED_SUPER_ADMIN_PASSWORD is required}
+      SEED_ADMIN_EMAIL: ""
+      SEED_ADMIN_PASSWORD: ""
+      METRICS_TOKEN: ${METRICS_TOKEN:?METRICS_TOKEN is required}
+      SWAGGER_ENABLED: "false"
+    read_only: true
+    tmpfs:
+      - /tmp
+    security_opt:
+      - no-new-privileges:true
+    restart: always
+    deploy:
+      resources:
+        limits: { memory: 512m, cpus: "1.0" }
+
+  frontend:
+    read_only: true
+    tmpfs:
+      - /tmp
+      - /var/cache/nginx
+    security_opt:
+      - no-new-privileges:true
+    restart: always
