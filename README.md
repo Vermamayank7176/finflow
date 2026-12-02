@@ -4,6 +4,21 @@
 > connects to a bank, card network or payment gateway, and it makes no claim of regulatory
 > compliance or fitness to run a real financial service.
 
+## Live demo
+
+| What | Link |
+|---|---|
+| Web app | https://finflow-rps3.onrender.com |
+| API docs (Swagger) | https://finflow-rps3.onrender.com/api/docs |
+| Health check | https://finflow-rps3.onrender.com/health |
+
+Demo login: `aarav@finflow.local` / `Demo#Passw0rd` (simulated money only).
+
+The demo runs on free hosting (Render + MongoDB Atlas). It sleeps after 15 minutes without
+visitors, so the first visit can take about a minute to load. To stay within the free tier it
+runs without Kafka and Redis, using an in-process event bus instead. The full stack runs
+locally with Docker (see below).
+
 FinFlow is a MERN-stack wallet platform built to show **financial correctness under real-world
 conditions**: atomic transfers, double-entry accounting, idempotent APIs, concurrency control,
 a transactional outbox to Kafka, real-time notifications, risk flags, reconciliation and a full
